@@ -43,6 +43,7 @@ trips:
     - label: Lunch in Uptown (optional)
       low: 25
       high: 45
+      optional: true
     best_time:
     - Spring and fall are the prettiest; summer mornings are cooler and calmer.
     - The RiverWalk is a city park, open every day.
@@ -105,9 +106,11 @@ trips:
     - label: Guided mural walk (optional, $10 each)
       low: 0
       high: 20
+      optional: true
     - label: Snack or lunch downtown
       low: 20
       high: 40
+      optional: true
     best_time:
     - Good any time of year; pick a mild, dry day.
     - Start at the Visitor Center, 101 E. Broad St., for the brochure.
@@ -169,6 +172,7 @@ trips:
     - label: Lunch nearby
       low: 25
       high: 45
+      optional: true
     best_time:
     - Any season; it's indoors and air-conditioned.
     - Tue, Wed, Fri, Sat 10-5; Thu 10-8; Sun 1-5; closed Mondays.
@@ -225,6 +229,7 @@ trips:
     - label: Lunch in Warm Springs
       low: 25
       high: 40
+      optional: true
     best_time:
     - Open daily, 9:00-4:45.
     - Spring and fall are lovely for the grounds; the museum is indoors year-round.
@@ -280,6 +285,7 @@ trips:
     - label: Food and drinks
       low: 20
       high: 45
+      optional: true
     best_time:
     - Concert season runs spring through fall.
     - The 2027 lineup usually appears in early spring; 2026 brought shows from April to October.
@@ -339,6 +345,7 @@ trips:
     - label: Food truck bites
       low: 20
       high: 30
+      optional: true
     best_time:
     - Mon-Wed 3-9, Thu 3-10, Fri-Sat 3-11, Sun 12:30-8 (per Explore Georgia).
     - Weekends usually bring food trucks.
@@ -398,6 +405,7 @@ trips:
     - label: Dinner downtown
       low: 40
       high: 75
+      optional: true
     best_time:
     - The 2026-27 season runs through spring 2027 (it opened with Dreamgirls in September).
     - 'Box office: Tue-Fri 10-5:30, 706-327-3688.'
@@ -515,6 +523,7 @@ trips:
     - label: Lunch at the resort
       low: 30
       high: 50
+      optional: true
     best_time:
     - Any time of year; the spa is indoors.
     - Open Sun-Thu 9:30-4:00, Fri-Sat 9:30-6:00.
@@ -573,9 +582,11 @@ trips:
     - label: Lunch in Plains
       low: 20
       high: 35
+      optional: true
     - label: Peanut treats from town
       low: 5
       high: 15
+      optional: true
     best_time:
     - 'Visitor center (Plains High School), depot and boyhood farm: daily 10-5 Eastern.'
     - 'Carter Gardens: 10-4. The Carter Home itself stays closed to visitors.'
@@ -694,6 +705,7 @@ trips:
     - label: Lunch on Main Street
       low: 30
       high: 50
+      optional: true
     best_time:
     - Year-round; weekdays are quieter.
     - Downtown is compact, with cafés for rest stops between shops.
@@ -753,6 +765,7 @@ trips:
     - label: Lunch nearby
       low: 25
       high: 40
+      optional: true
     best_time:
     - Mon-Sat 9-5, Sun 1-5.
     - Closed New Year's Day, Easter, Thanksgiving and Christmas; closes at 1 pm Christmas Eve and New Year's Eve.
@@ -806,6 +819,7 @@ trips:
     - label: Lunch at the garden or Midtown
       low: 30
       high: 50
+      optional: true
     best_time:
     - Spring (tulips and azaleas) and fall are spectacular.
     - Hours change by season; it's typically open Tue-Sun and closed most Mondays.
@@ -866,6 +880,7 @@ trips:
     - label: Lunch at the museum café
       low: 25
       high: 40
+      optional: true
     best_time:
     - Open daily 10-5; the forest trails close at 4:30.
     - Seniors (65+) get an extra $1 off on Tuesdays.
@@ -991,6 +1006,7 @@ trips:
     - label: Lunch in Midtown
       low: 30
       high: 50
+      optional: true
     best_time:
     - Tue-Sat 10-5, Sun 12-5, closed Mondays; last tickets an hour before closing.
     - Admission is free on the second Sunday of each month (UPS Second Sunday).
@@ -1106,6 +1122,7 @@ trips:
     - label: Lunch
       low: 30
       high: 50
+      optional: true
     best_time:
     - Open 365 days; hours vary by day, and last entry is 30 minutes before closing.
     - Weekday mornings are calmest.
@@ -1164,6 +1181,7 @@ trips:
     - label: Dinner in Midtown
       low: 60
       high: 100
+      optional: true
     - label: Parking
       low: 20
       high: 40
@@ -1227,9 +1245,11 @@ trips:
     - label: Peach ice cream and treats
       low: 10
       high: 20
+      optional: true
     - label: Peaches to take home
       low: 10
       high: 25
+      optional: true
     best_time:
     - Peach season runs roughly mid-May to mid-August; guided tours are offered in June and July.
     - The store and café are open year-round, about 9-5 or later.
@@ -1286,9 +1306,11 @@ trips:
     - label: Lunch in Montgomery
       low: 25
       high: 45
+      optional: true
     - label: A Shakespeare Festival play (optional)
       low: 0
       high: 120
+      optional: true
     best_time:
     - Spring and fall are best for the grounds.
     - 'Montgomery Museum of Fine Arts: Tue-Sun 10-5, closed Mondays and major holidays.'
@@ -1345,6 +1367,7 @@ trips:
     - label: Lunch or a picnic
       low: 20
       high: 45
+      optional: true
     best_time:
     - Open every day of the year.
     - 'Hours: 7 am-7 pm (early March to November 1); 7 am-5 pm the rest of the year.'
@@ -1402,6 +1425,7 @@ trips:
     - label: Lunch in Cartersville
       low: 25
       high: 40
+      optional: true
     best_time:
     - Tue-Sat 10-5, Sun 1-5, closed Mondays.
     - Second Thursdays stay open until 8 pm with free family evenings.
@@ -1462,6 +1486,7 @@ trips:
     - label: Lunch
       low: 25
       high: 40
+      optional: true
     best_time:
     - 'School year: weekdays 12-5, weekends 10-5. Summer: daily 10-5.'
     - Pair it with the Booth Western Art Museum nearby.
@@ -1518,6 +1543,7 @@ trips:
     - label: Lunch at the lodge or in Dawsonville
       low: 30
       high: 50
+      optional: true
     best_time:
     - Late October to early November for fall color; spring for the strongest flow.
     - The park is open year-round during daylight; visitor center about 8-5 (8-6 on weekends).
@@ -1578,6 +1604,7 @@ trips:
     - label: Lunch in Blue Ridge
       low: 30
       high: 50
+      optional: true
     best_time:
     - Apple season runs about August to October; fall color peaks in late October.
     - Tractor tours run year-round, about 10-4, mostly Friday to Sunday.
@@ -1635,6 +1662,7 @@ trips:
     - label: Café lunch
       low: 50
       high: 80
+      optional: true
     best_time:
     - Thursday-Sunday, 11-5 (last tasting at 4), March-December; shorter hours in winter.
     - Fall harvest and spring are the prettiest.
@@ -1691,6 +1719,7 @@ trips:
     - label: Lunch in Blue Ridge
       low: 30
       high: 50
+      optional: true
     best_time:
     - Fall color (late October) is the showstopper; spring is lovely too.
     - Departures are usually 10 am, 11 am or 3 pm; arrive 45 minutes early.
@@ -1753,6 +1782,7 @@ trips:
     - label: Lunch at the resort
       low: 50
       high: 90
+      optional: true
     best_time:
     - Any time of year; the spa and tasting room are indoors.
     - Weekdays are calmer and easier to book.
