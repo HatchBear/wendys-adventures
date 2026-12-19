@@ -1,0 +1,57 @@
+# Layout and style settings for the printed pieces.
+# All lengths are in inches. Card coordinates are measured from the card's
+# TOP-LEFT corner, with the card in landscape (5.5 wide x 4.25 tall).
+
+site:
+  # Locked once cards are printed: every QR code points under this.
+  base_url: "https://hatchbear.github.io/wendys-adventures/"
+  trip_path: "t/"            # trip pages live at <base_url>t/<token>/
+
+card:
+  width: 5.5                 # Avery 8387, landscape
+  height: 4.25
+  safe_margin: 0.22          # keep artwork inside this; inkjets can't print the sheet edge
+
+scratch_zone:
+  # Where the scratch-off material goes. Change these to match what you measure.
+  width: 2.0
+  height: 2.0
+  x: 3.18                    # left edge of the zone, from the card's left edge
+  y: 1.28                    # top edge of the zone, from the card's top edge
+  corner_radius: 0.12
+  inner_padding: 0.09        # keep QR/title this far inside the zone (sticker placement wiggle room)
+  guide_offset: 0.05         # dashed placement guide drawn this far outside the zone
+
+qr:
+  module_size_min: 0.8       # spec minimum for the code itself (quiet zone excluded)
+  size: 1.0                  # printed size of the code itself (quiet zone excluded)
+  error: "q"                 # error-correction level (Q = ~25% recoverable)
+
+sheet:                       # Avery 8387 = 2 x 2 cards filling a letter sheet, no gutters
+  width: 11.0
+  height: 8.5
+  cols: 2
+  rows: 2
+
+colors:
+  ink: "#3F3653"             # soft plum-charcoal for text and line icons
+  ink_soft: "#8A8199"
+  ink_faint: "#DCD7E3"
+  qr: "#231E2E"              # near-black for maximum scan contrast
+  paper: "#FFFCF7"           # warm cream
+  berry: "#C2577A"
+  pine: "#4F8A74"
+  summer: "#D9A032"
+  spring: "#D46F95"
+  fall: "#D27A45"
+  winter: "#5E97C6"
+  pastels:                   # one family per card (front accent + back pattern)
+    blush: { bg: "#FBE3E4", mid: "#F2BCC3", deep: "#C2577A" }
+    mint: { bg: "#E2F3EA", mid: "#B6DFCB", deep: "#4F8A74" }
+    butter: { bg: "#FDF3D3", mid: "#F5DD95", deep: "#B88A1E" }
+    lavender: { bg: "#ECE7F8", mid: "#CFC4EE", deep: "#6E5BA8" }
+    sky: { bg: "#E2EEF9", mid: "#B9D4EE", deep: "#3F78A8" }
+    peach: { bg: "#FDE8DB", mid: "#F5C4A6", deep: "#C06A3D" }
+
+icons:
+  stroke_width: 1.75         # in the 24-unit icon grid; every icon is drawn at this weight
