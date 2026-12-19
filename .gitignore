@@ -1,0 +1,8 @@
+# Private: home address and anything derived from it
+private/
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+# Build scratch
+output/_raster/

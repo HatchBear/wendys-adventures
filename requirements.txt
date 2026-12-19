@@ -1,0 +1,10 @@
+reportlab==5.1.3
+segno
+pymupdf
+pyzbar
+pillow
+pyyaml
+jinja2
+svglib
+requests
+fonttools

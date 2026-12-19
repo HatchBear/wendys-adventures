@@ -1,0 +1,791 @@
+site:
+  all_trips_token: 3purmrxn
+trips:
+- card: 1
+  token: d39g9ekr
+  title: Columbus RiverWalk Stroll & Coffee
+  location: Columbus, GA
+  region: Local & Under 1 Hour
+  drive_time: ~40 mins away
+  drive_minutes: 40
+  drive_miles_one_way: 29
+  clocks: 1
+  mobility: 1
+  expense: 1
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Outdoor & Café
+  front_clue: Trade the car for a smooth waterfront promenade right next door, followed by a warm mug
+    at a nearby café.
+  clue_word: Meander
+  why_it_fits: Enjoy a flat, paved walk along the Chattahoochee River with benches and river views, paired
+    with a stop at a nearby café for coffee and a break.
+  practical_details: Smooth paved path, easy parking access, and plenty of seating along the water.
+  geo:
+    lat: 32.47869
+    lon: -84.99331
+- card: 2
+  token: msnapdbm
+  title: Pine Mountain Downtown Mural Scavenger Hunt
+  location: Pine Mountain, GA
+  region: Local & Under 1 Hour
+  drive_time: ~15 mins away
+  drive_minutes: 15
+  drive_miles_one_way: 10
+  clocks: 1
+  mobility: 1
+  expense: 1
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Outdoor Town Stroll
+  front_clue: Play detective in a charming neighboring town where oversized wall art hides in plain sight
+    between cozy storefronts.
+  clue_word: Sleuth
+  why_it_fits: Take a relaxed, self-paced tour spotting colorful murals and historic details around Pine
+    Mountain's small downtown blocks without steep climbs or long stretches on your feet.
+  practical_details: Flat sidewalks, close street/lot parking, and easy stops at local shops and cafes.
+  geo:
+    lat: 32.86485
+    lon: -84.8541
+- card: 3
+  token: 9stq7jbz
+  title: The Columbus Museum & Sculpture Garden
+  location: Columbus, GA
+  region: Local & Under 1 Hour
+  drive_time: ~30 mins away
+  drive_minutes: 30
+  drive_miles_one_way: 31
+  clocks: 1
+  mobility: 1
+  expense: 1
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor & Garden
+  front_clue: Step inside cool, quiet galleries of American creativity, then wander past outdoor sculptures
+    without breaking a sweat.
+  clue_word: Muse
+  why_it_fits: Wander air-conditioned galleries featuring American art and regional history, plus easy
+    outdoor garden paths at your own pace.
+  practical_details: Step-free museum access, benches throughout, and convenient parking right outside.
+  geo:
+    lat: 32.46717
+    lon: -84.97415
+- card: 4
+  token: gyxz9ax8
+  title: Roosevelt’s Little White House & Museum
+  location: Warm Springs, GA
+  region: Local & Under 1 Hour
+  drive_time: ~25 mins away
+  drive_minutes: 25
+  drive_miles_one_way: 21
+  clocks: 1
+  mobility: 1
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Historic Indoor/Outdoor
+  front_clue: Visit the peaceful Georgia sanctuary where a U.S. president came to rest, recover, and escape
+    the weight of the world.
+  clue_word: Retreat
+  why_it_fits: Step into Franklin D. Roosevelt’s historic retreat and museum to see preserved rooms, memorabilia,
+    and grounds with minimal strain.
+  practical_details: Accessible museum layout and short distances from parking to exhibits.
+  geo:
+    lat: 32.8817
+    lon: -84.68617
+- card: 5
+  token: jysyy3bz
+  title: Sweetland Amphitheatre Concert or Movie Night
+  location: LaGrange, GA
+  region: Local & Under 1 Hour
+  drive_time: ~35 mins away
+  drive_minutes: 35
+  drive_miles_one_way: 28
+  clocks: 1
+  mobility: 1
+  expense: 2
+  best_season_label: Spring–Fall
+  seasons:
+  - spring
+  - summer
+  - fall
+  setting: Evening Outdoor Venue
+  front_clue: Settle in under the evening sky for live music or a big-screen classic at an open-air bowl
+    built for relaxing.
+  clue_word: Encore
+  why_it_fits: Catch an evening concert or outdoor movie in a lively open-air venue where you can settle
+    in and enjoy the show without rushing.
+  practical_details: Paved walkways, reserved seating options, and concessions on-site.
+  geo:
+    lat: 33.04486
+    lon: -85.03254
+- card: 6
+  token: rue4ejy2
+  title: Wild Leap Brew Co. Tasting & Courtyard Hangout
+  location: LaGrange, GA
+  region: Local & Under 1 Hour
+  drive_time: ~35 mins away
+  drive_minutes: 35
+  drive_miles_one_way: 27
+  clocks: 1
+  mobility: 1
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor/Courtyard
+  front_clue: Pull up a chair in a lively courtyard to sample small-batch local pours and unwind with
+    zero agenda.
+  clue_word: Cheers
+  why_it_fits: Sample small-batch craft beers or non-alcoholic options and relax in the courtyard or taproom
+    for an easygoing afternoon or evening.
+  practical_details: Flat entry, ample seating, and casual food/drink options on-site.
+  geo:
+    lat: 33.03488
+    lon: -85.03134
+- card: 7
+  token: na7zb4kd
+  title: Springer Opera House Live Theatre Show
+  location: Columbus, GA
+  region: Local & Under 1 Hour
+  drive_time: ~40 mins away
+  drive_minutes: 40
+  drive_miles_one_way: 35
+  clocks: 1
+  mobility: 1
+  expense: 3
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor Evening
+  front_clue: Take your seats inside Georgia's historic State Theatre for a night of live drama, comedy,
+    or music.
+  clue_word: Bravo
+  why_it_fits: Dress up or keep it casual for a live stage performance inside Georgia's historic State
+    Theatre, offering big entertainment with seated comfort.
+  practical_details: Indoor theater seating, elevator/accessible options depending on seating tier, and
+    nearby downtown dining.
+  geo:
+    lat: 32.46504
+    lon: -84.99137
+- card: 8
+  token: ukqhayvn
+  title: Harriott II Riverboat Sunset Dinner Cruise
+  location: Montgomery, AL
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 45 mins away
+  drive_minutes: 105
+  drive_miles_one_way: 106
+  clocks: 2
+  mobility: 1
+  expense: 3
+  best_season_label: Spring–Fall
+  seasons:
+  - spring
+  - summer
+  - fall
+  setting: On the River
+  front_clue: Let someone else steer while you enjoy dinner and golden-hour reflections across a calm,
+    wide river.
+  clue_word: Ahoy
+  why_it_fits: Trade driving and walking for calm Alabama River views at golden hour, with a sit-down
+    meal aboard a classic paddle-wheel riverboat.
+  practical_details: Board through the Riverfront Park tunnel entrance; seated dining throughout and river
+    views as dusk settles. Montgomery is on Central Time.
+  geo:
+    lat: 32.38252
+    lon: -86.31278
+- card: 9
+  token: avsatm3f
+  title: Spa Day at The Spa at Callaway Gardens
+  location: Pine Mountain, GA
+  region: Local & Under 1 Hour
+  drive_time: ~15 mins away
+  drive_minutes: 15
+  drive_miles_one_way: 9
+  clocks: 1
+  mobility: 1
+  expense: 4
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor Luxury
+  front_clue: Leave your phone on silent for an afternoon of warm steam, quiet lounges, and head-to-toe
+    pampering right in our backyard.
+  clue_word: Pampered
+  why_it_fits: Unwind with dedicated relaxation time, soothing treatments, and quiet downtime close to
+    home.
+  practical_details: Calm indoor spa environment, lounge seating, and an unhurried pace.
+  geo:
+    lat: 32.82978
+    lon: -84.85623
+- card: 10
+  token: 4h6qkvqj
+  title: Jimmy Carter National Historical Park & Plains Town Walk
+  location: Plains, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 25 mins away
+  drive_minutes: 85
+  drive_miles_one_way: 81
+  clocks: 1
+  mobility: 1
+  expense: 1
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Historic Small Town
+  front_clue: Take a slow-paced drive south to a sleepy railroad town famous for peanuts, front-porch
+    charm, and presidential roots.
+  clue_word: Whistlestop
+  why_it_fits: Explore small-town history connected to the 39th U.S. president with short, manageable
+    stops along Plains' quiet streets and historic sites.
+  practical_details: Mostly level ground, compact town layout, and easy parking near main stops.
+  geo:
+    lat: 32.02672
+    lon: -84.43225
+- card: 11
+  token: qmcgtsy7
+  title: Peachtree City Golf Cart Path Rental & Lakeside Lunch
+  location: Peachtree City, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 10 mins away
+  drive_minutes: 70
+  drive_miles_one_way: 62
+  clocks: 1
+  mobility: 1
+  expense: 2
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Outdoor & Lakeside
+  front_clue: Ditch the hiking boots for four small wheels and 100 miles of winding cart paths leading
+    straight to a lakeside lunch.
+  clue_word: Joyride
+  why_it_fits: Cruise Peachtree City’s famous multi-use cart paths instead of walking long distances,
+    stopping by the water or town center for lunch.
+  practical_details: Smooth paved paths, seated cart ride, and plenty of lunch spots along the route.
+  geo:
+    lat: 33.39755
+    lon: -84.58983
+- card: 12
+  token: 2x95qbyq
+  title: Senoia Walking Dead Film Tour & Main Street Boutiques
+  location: Senoia, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 15 mins away
+  drive_minutes: 75
+  drive_miles_one_way: 50
+  clocks: 1
+  mobility: 1
+  expense: 1
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Small Town & Shops
+  front_clue: Stroll a picturesque Main Street that doubled as a famous post-apocalyptic TV backdrop—minus
+    the zombies, plus great boutiques.
+  clue_word: Backlot
+  why_it_fits: Spot recognizable filming locations and browse independent shops along Senoia’s compact
+    downtown with flexible breaks whenever you want.
+  practical_details: Sidewalks and small-town storefronts close together, with cafes to rest between stops.
+  geo:
+    lat: 33.30117
+    lon: -84.554
+- card: 13
+  token: yj84tr9h
+  title: Museum of Aviation at Robins AFB
+  location: Warner Robins, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 45 mins away
+  drive_minutes: 105
+  drive_miles_one_way: 92
+  clocks: 2
+  mobility: 1
+  expense: 1
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor Hangars
+  front_clue: Walk beneath the wings of Cold War jets and historic warbirds inside massive climate-controlled
+    hangars.
+  clue_word: Wingspan
+  why_it_fits: Tour hangars filled with historic aircraft and aviation exhibits indoors where you can
+    move easily between displays and take breaks.
+  practical_details: Large indoor spaces, level floors, and plenty of room to pace your visit.
+  geo:
+    lat: 32.59186
+    lon: -83.58687
+- card: 14
+  token: e7jpagx6
+  title: Atlanta Botanical Garden
+  location: Atlanta, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 30 mins away
+  drive_minutes: 90
+  drive_miles_one_way: 91
+  clocks: 2
+  mobility: 2
+  expense: 2
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Gardens & Conservatory
+  front_clue: Escape into an urban oasis of towering glass conservatories, vibrant blooms, and shaded
+    canopy walks.
+  clue_word: Bloom
+  why_it_fits: Stroll through themed plant collections and conservatory spaces with a mix of paved paths
+    and gentle garden slopes.
+  practical_details: Mobility 2—mostly even walkways with some gradual grade changes and resting benches.
+  geo:
+    lat: 33.79108
+    lon: -84.37323
+- card: 15
+  token: cfebhbem
+  title: Fernbank Museum of Natural History & WildWoods
+  location: Atlanta, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 35 mins away
+  drive_minutes: 95
+  drive_miles_one_way: 92
+  clocks: 2
+  mobility: 2
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Museum & Woodland
+  front_clue: Meet prehistoric giants indoors before stepping out onto elevated forest walkways tucked
+    inside the city.
+  clue_word: Roar
+  why_it_fits: Pair indoor natural history exhibits with an outdoor walk through WildWoods for a varied
+    day trip in Atlanta.
+  practical_details: Mobility 2—indoor museum floors plus natural woodland paths with gentle elevation
+    shifts.
+  geo:
+    lat: 33.77393
+    lon: -84.32784
+- card: 16
+  token: 6jemv5up
+  title: Ponce City Market Food Hall & Skyline Park
+  location: Atlanta, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 30 mins away
+  drive_minutes: 90
+  drive_miles_one_way: 91
+  clocks: 2
+  mobility: 1
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Food Hall & Rooftop
+  front_clue: Graze your way through an iconic brick warehouse turned culinary playground, then take the
+    elevator up for skyline views.
+  clue_word: Graze
+  why_it_fits: Sample food stalls, browse shops inside the historic building, and head up to the roof
+    for games, views, and an easy hangout.
+  practical_details: Elevators, indoor seating, and lots of food/rest options under one roof.
+  geo:
+    lat: 33.77244
+    lon: -84.3652
+- card: 17
+  token: pntf5zcy
+  title: High Museum of Art
+  location: Atlanta, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 30 mins away
+  drive_minutes: 90
+  drive_miles_one_way: 91
+  clocks: 2
+  mobility: 1
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor Art Museum
+  front_clue: Wander sun-drenched white ramps and quiet galleries filled with world-class art, photography,
+    and design.
+  clue_word: Masterpiece
+  why_it_fits: Enjoy modern, classic, and photography exhibitions across bright, quiet galleries at your
+    own speed.
+  practical_details: Climate-controlled indoor galleries, elevator access across levels, and seating in
+    exhibition areas.
+  geo:
+    lat: 33.78955
+    lon: -84.38627
+- card: 18
+  token: b88wey7w
+  title: Serenbe Afternoon Stroll & Farm-to-Table Lunch
+  location: Chattahoochee Hills, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 15 mins away
+  drive_minutes: 75
+  drive_miles_one_way: 68
+  clocks: 1
+  mobility: 2
+  expense: 3
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Village & Dining
+  front_clue: Spend an unhurried afternoon wandering a storybook woodland hamlet before sitting down to
+    a fresh, seasonal harvest meal.
+  clue_word: Storybook
+  why_it_fits: Experience a thoughtfully planned wellness community and enjoy a seasonal meal featuring
+    local ingredients.
+  practical_details: Mobility 2—some uneven or landscaped paths around the hamlet, paired with sit-down
+    dining.
+  geo:
+    lat: 33.52541
+    lon: -84.73718
+- card: 19
+  token: mbcy9yyg
+  title: Georgia Aquarium
+  location: Atlanta, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 30 mins away
+  drive_minutes: 90
+  drive_miles_one_way: 90
+  clocks: 2
+  mobility: 1
+  expense: 3
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor Immersion
+  front_clue: Stand face-to-face with gentle ocean giants behind a massive underwater viewing window without
+    getting a drop of water on you.
+  clue_word: Fintastic
+  why_it_fits: Watch whale sharks, manta rays, sea otters, and underwater tunnels in a cool, immersive
+    indoor setting.
+  practical_details: Step-free indoor pathways, viewing benches at major galleries, and all-weather comfort.
+  geo:
+    lat: 33.76327
+    lon: -84.39512
+- card: 20
+  token: 5yyfa4nq
+  title: Fox Theatre Broadway Show & Marquee Club
+  location: Atlanta, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 30 mins away
+  drive_minutes: 90
+  drive_miles_one_way: 89
+  clocks: 2
+  mobility: 1
+  expense: 4
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Glamorous Night Out
+  front_clue: Gaze up at a simulated starlit Arabian sky inside a legendary palace theater for a bucket-list
+    Broadway evening.
+  clue_word: Starlit
+  why_it_fits: Make a special night out of a major touring show inside one of the South’s most ornate
+    historic venues, complete with elevated lounge perks.
+  practical_details: Reserved theater seating and lounge access; plan ahead for Midtown traffic and parking.
+  geo:
+    lat: 33.77264
+    lon: -84.38556
+- card: 21
+  token: vwdhz6tk
+  title: Lane Southern Orchards Peach Tour & Café
+  location: Fort Valley, GA
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 30 mins away
+  drive_minutes: 90
+  drive_miles_one_way: 74
+  clocks: 2
+  mobility: 1
+  expense: 1
+  best_season_label: Summer
+  seasons:
+  - summer
+  setting: Orchard & Café
+  front_clue: Head into Georgia’s agricultural heartland to see how our state’s most famous fruit gets
+    from tree to table—and grab a sweet treat.
+  clue_word: Fuzzy
+  why_it_fits: Learn about Georgia peach farming and enjoy a casual meal or treat in the café during a
+    classic Middle Georgia drive.
+  practical_details: Easy-to-navigate grounds and sit-down café seating.
+  geo:
+    lat: 32.55857
+    lon: -83.82832
+- card: 22
+  token: 8bpfkj2h
+  title: Alabama Shakespeare Festival Grounds & Blount Cultural Park
+  location: Montgomery, AL
+  region: 1 to 2 Hours Away
+  drive_time: ~1 hr 35 mins away
+  drive_minutes: 95
+  drive_miles_one_way: 99
+  clocks: 2
+  mobility: 1
+  expense: 1
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Cultural Park
+  front_clue: Cross the state line for a peaceful stroll past swan-dotted ponds, manicured lawns, and
+    Tudor-style theater grounds.
+  clue_word: Swanky
+  why_it_fits: Take in park scenery, ponds, and cultural grounds in Montgomery with a relaxed, unhurried
+    pace.
+  practical_details: Level park areas and walking paths with plenty of open space.
+  geo:
+    lat: 32.34986
+    lon: -86.21297
+- card: 23
+  token: 482nj7tn
+  title: Birmingham Botanical Gardens
+  location: Birmingham, AL
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 50 mins away
+  drive_minutes: 170
+  drive_miles_one_way: 154
+  clocks: 3
+  mobility: 1
+  expense: 1
+  best_season_label: Spring/Fall
+  seasons:
+  - spring
+  - fall
+  setting: Botanical Gardens
+  front_clue: Take a road trip west to wander a tranquil Japanese garden and glass conservatory where
+    admission won't cost a dime.
+  clue_word: Zen
+  why_it_fits: Wander themed gardens, Japanese garden features, and conservatories on a scenic trip west
+    into Alabama.
+  practical_details: Paved paths and gentle garden routes with benches and restrooms on-site.
+  geo:
+    lat: 33.49007
+    lon: -86.77591
+- card: 24
+  token: xtqr6a5v
+  title: Booth Western Art Museum
+  location: Cartersville, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 15 mins away
+  drive_minutes: 135
+  drive_miles_one_way: 127
+  clocks: 2
+  mobility: 1
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Indoor Museum
+  front_clue: Saddle up for a trip north to explore sweeping frontier landscapes, cowboy sculptures, and
+    presidential artifacts indoors.
+  clue_word: Yeehaw
+  why_it_fits: Explore expansive Western art, presidential letters, and galleries in Cartersville without
+    needing a strenuous outdoor trek.
+  practical_details: Indoor galleries with elevators and seating along the route.
+  geo:
+    lat: 34.16837
+    lon: -84.7963
+- card: 25
+  token: cden2azt
+  title: Tellus Science Museum & Planetarium
+  location: Cartersville, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 15 mins away
+  drive_minutes: 135
+  drive_miles_one_way: 131
+  clocks: 2
+  mobility: 1
+  expense: 2
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Museum & Planetarium
+  front_clue: Spark your curiosity with glittering gemstones, towering dinosaur skeletons, and a reclining
+    journey through the night sky.
+  clue_word: Eureka
+  why_it_fits: Check out fossils, minerals, space exhibits, and a planetarium show for a fun, curiosity-driven
+    day trip.
+  practical_details: Smooth indoor exhibit halls and seated planetarium viewing.
+  geo:
+    lat: 34.24223
+    lon: -84.77096
+- card: 26
+  token: ttc46k93
+  title: Amicalola Falls State Park (Top-of-Falls Accessible Overlook)
+  location: Dawsonville, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 45 mins away
+  drive_minutes: 165
+  drive_miles_one_way: 162
+  clocks: 3
+  mobility: 1
+  expense: 1
+  best_season_label: Fall/Spring
+  seasons:
+  - fall
+  - spring
+  setting: Mountain Overlook
+  front_clue: Drive straight to the top of Georgia’s tallest cascading waterfall for sweeping Blue Ridge
+    views—zero stairs required.
+  clue_word: Cascade
+  why_it_fits: Get mountain views and waterfall scenery near the top of the falls without tackling the
+    steep main stair climb.
+  practical_details: Designed for accessible viewing near the upper overlook area—skip the strenuous lower
+    stair trail.
+  geo:
+    lat: 34.56535
+    lon: -84.24272
+- card: 27
+  token: 7rafjuq3
+  title: Mercier Orchards Tractor Tour & Fried Pies
+  location: Blue Ridge, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 55 mins away
+  drive_minutes: 175
+  drive_miles_one_way: 179
+  clocks: 3
+  mobility: 1
+  expense: 2
+  best_season_label: Fall
+  seasons:
+  - fall
+  setting: Mountain Orchard
+  front_clue: Hop on a scenic tractor ride through crisp mountain apple rows, then warm up with fresh-baked
+    fried pies.
+  clue_word: Crisp
+  why_it_fits: Ride a tractor through the orchard in the North Georgia mountains and pick up warm fried
+    pies and treats at the market.
+  practical_details: Seated tractor ride and indoor market/bakery browsing with short walking stretches.
+  geo:
+    lat: 34.88635
+    lon: -84.34087
+- card: 28
+  token: b788te9m
+  title: Wolf Mountain Vineyards Tasting & Terrace Views
+  location: Dahlonega, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 45 mins away
+  drive_minutes: 165
+  drive_miles_one_way: 159
+  clocks: 3
+  mobility: 1
+  expense: 3
+  best_season_label: Fall/Spring
+  seasons:
+  - fall
+  - spring
+  setting: Mountain Vineyard
+  front_clue: Raise a glass on a sunlit terrace overlooking rolling North Georgia foothills and rows of
+    mountain vines.
+  clue_word: Uncorked
+  why_it_fits: Sip local wines with mountain views in Dahlonega for a laid-back afternoon away from the
+    usual routine.
+  practical_details: Seated tasting areas and scenic overlooks; some vineyards have gravel or hillside
+    steps between buildings.
+  geo:
+    lat: 34.59422
+    lon: -83.97993
+- card: 29
+  token: 57c8nc89
+  title: Blue Ridge Scenic Railway (Climate-Controlled Coach)
+  location: Blue Ridge, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 55 mins away
+  drive_minutes: 175
+  drive_miles_one_way: 176
+  clocks: 3
+  mobility: 1
+  expense: 3
+  best_season_label: Fall/Spring
+  seasons:
+  - fall
+  - spring
+  setting: Scenic Railcar
+  front_clue: Lean back in a climate-controlled railcar as the track winds alongside a rushing mountain
+    river.
+  clue_word: Choo-choo
+  why_it_fits: Relax in a closed, climate-controlled coach as the train rolls through mountain scenery
+    along the Toccoa River.
+  practical_details: Seated train travel with climate control and minimal walking once boarded.
+  geo:
+    lat: 34.86556
+    lon: -84.32473
+- card: 30
+  token: e6jtnr2f
+  title: Chateau Elan Winery Tasting & Couples Spa Afternoon
+  location: Braselton, GA
+  region: 2 to 3 Hours Away
+  drive_time: ~2 hrs 15 mins away
+  drive_minutes: 135
+  drive_miles_one_way: 133
+  clocks: 2
+  mobility: 1
+  expense: 4
+  best_season_label: Year-Round
+  seasons:
+  - spring
+  - summer
+  - fall
+  - winter
+  setting: Luxury Resort
+  front_clue: Pretend you've flown to the French countryside for an afternoon of estate wine tastings
+    and couples spa relaxation.
+  clue_word: Ooh-la-la
+  why_it_fits: Combine wine tasting with spa pampering at a resort estate for a high-end getaway experience.
+  practical_details: Resort-style amenities, seated tastings, and spa lounge relaxation.
+  geo:
+    lat: 34.10015
+    lon: -83.81685
