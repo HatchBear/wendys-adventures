@@ -55,3 +55,17 @@ colors:
 
 icons:
   stroke_width: 1.75         # in the 24-unit icon grid; every icon is drawn at this weight
+
+box:
+  # Two-piece box: a tray (base) and a telescoping lid, each on one letter sheet.
+  # Avery 8387 doesn't publish a caliper; 216 gsm matte is typically ~0.0105".
+  card_thickness: 0.0105
+  scratch_layer: 0.001       # added by the scratch-off film on each card
+  card_count: 30
+  clearance: 0.075           # gap between the cards and each inside wall
+  base_depth: 0.75           # inside depth of the base (stack is ~0.35", leaves room for fingers)
+  lid_depth: 0.55
+  lid_clearance: 0.025       # gap between the base's outside and the lid's inside, each side
+  board_thickness: 0.012     # box cardstock (65-80 lb cover); used for fold allowances
+  thumb_notch_radius: 0.42   # finger notches on the long walls of the base
+  page_margin: 0.3           # keep the whole net at least this far from the sheet edge
