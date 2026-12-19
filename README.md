@@ -6,6 +6,7 @@ that opens that trip's page.
 
 - **Site:** https://hatchbear.github.io/wendys-adventures/ (the welcome page lists no trips)
 - **Trip pages:** `…/t/<token>/`, one per card. These are the URLs printed in the QR codes.
+- **"Code won't scan?" backup page:** `…/<backup_token>/`. It has one big button per card number, plus the clue word, and no trip names. If a QR code gets scratched too far to scan, open this page and tap the number from the back of the card. Live link: https://hatchbear.github.io/wendys-adventures/5f9rf8yuas/
 - **All trips (hidden):** `…/<all_trips_token>/`. The token is in `data/trips.yaml` under `site:`.
 
 ## What's where

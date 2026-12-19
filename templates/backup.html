@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block bodyclass %}backup{% endblock %}
+{% block main %}
+<section class="trip-hero">
+  <h1>Code won't scan?</h1>
+  <p class="lead">No problem. Find the number on the back of your card and tap it below. Check the clue word matches the front.</p>
+</section>
+<ol class="num-grid">
+  {% for t in trips %}
+  <li><a href="{{ link(t) }}"><span class="big">{{ "%02d"|format(t.card) }}</span><small>{{ t.clue_word }}</small></a></li>
+  {% endfor %}
+</ol>
+{% endblock %}

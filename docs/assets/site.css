@@ -132,3 +132,13 @@ p { margin: 0 0 .9em; }
   .btn { transition: transform .1s ease; }
   .btn:active { transform: scale(.97); }
 }
+
+/* Backup page: big number buttons */
+.num-grid { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; }
+.num-grid a { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 88px;
+              background: #fff; border: 2px solid var(--blush-mid); border-radius: 16px; text-decoration: none;
+              color: var(--ink); box-shadow: 0 2px 0 var(--blush); padding: .5rem .25rem; }
+.num-grid .big { font-size: 1.9rem; font-weight: 900; color: var(--berry); line-height: 1.1; }
+.num-grid small { font-size: .85rem; font-weight: 700; color: var(--soft); overflow-wrap: anywhere; text-align: center; }
+.num-grid a:active { background: var(--blush); }
+@media (min-width: 40rem) { .num-grid { grid-template-columns: repeat(5, 1fr); } }

@@ -78,7 +78,11 @@ def build():
     write(f"{data['site']['all_trips_token']}/index.html",
           env.get_template("all.html").render(title="All adventures", trips=trips,
                                               link=lambda t: f"{base_path}{cfg['site']['trip_path']}{t['token']}/"))
-    print(f"built {len(trips)} trip pages + home, 404, all-trips into {DOCS}")
+    # Backup page: no trip names, just card numbers + clue words, for when a QR code won't scan.
+    write(f"{data['site']['backup_token']}/index.html",
+          env.get_template("backup.html").render(title="Code won't scan?", trips=trips,
+                                                 link=lambda t: f"{base_path}{cfg['site']['trip_path']}{t['token']}/"))
+    print(f"built {len(trips)} trip pages + home, 404, all-trips, backup into {DOCS}")
 
 
 if __name__ == "__main__":
