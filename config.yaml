@@ -24,7 +24,7 @@ scratch_zone:
 
 qr:
   module_size_min: 0.8       # spec minimum for the code itself (quiet zone excluded)
-  size: 1.0                  # printed size of the code itself (quiet zone excluded)
+  size: 1.1                  # printed size of the code itself (quiet zone excluded)
   error: "q"                 # error-correction level (Q = ~25% recoverable)
 
 sheet:                       # Avery 8387 = 2 x 2 cards filling a letter sheet, no gutters

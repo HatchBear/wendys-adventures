@@ -3,8 +3,8 @@
   python scripts/verify_qr.py output/proof_card_15.pdf
   python scripts/verify_qr.py output/cards_front.pdf
 
-Each page is rendered at 300 dpi. Every card's scratch zone is decoded twice:
-clean, and "scuffed" (blurred, low contrast, with grey residue specks) to
+Each page is rendered at 300 dpi. Every card's scratch zone must decode clean, and in at least 8 of 10
+"scuffed" variants (blurred, low contrast, with grey residue specks) to
 approximate a code read through leftover scratch-off film.
 """
 import random
@@ -17,6 +17,8 @@ from pyzbar.pyzbar import ZBarSymbol, decode
 from common import load_config, load_data, trip_url
 
 DPI = 300
+SCUFF_TRIES = 10   # random residue patterns per card
+SCUFF_PASS = 8     # must decode at least this many
 
 
 def scuff(img, seed):
@@ -71,12 +73,16 @@ def main(pdf_path, expected_order=None):
                 continue
             want = trip_url(cfg, trips[card_no])
             got = [d.data.decode() for d in decode(crop, symbols=[ZBarSymbol.QRCODE])]
-            got_s = [d.data.decode() for d in decode(scuff(crop, card_no), symbols=[ZBarSymbol.QRCODE])]
-            ok = got == [want] and got_s == [want]
+            scuffed_ok = sum(
+                [d.data.decode() for d in decode(scuff(crop, 1000 * k + card_no), symbols=[ZBarSymbol.QRCODE])] == [want]
+                for k in range(SCUFF_TRIES))
+            ok = got == [want] and scuffed_ok >= SCUFF_PASS
             failures += not ok
-            results.append((card_no, ok, want, got, got_s))
-            print(f"card {card_no:>2}: {'OK ' if ok else 'FAIL'} clean={got == [want]} scuffed={got_s == [want]} -> {want}")
-    print(f"\n{len(results) - failures}/{len(results)} QR codes decode to the right URL (clean and scuffed)")
+            results.append((card_no, ok, want, got, scuffed_ok))
+            print(f"card {card_no:>2}: {'OK ' if ok else 'FAIL'} clean={got == [want]} "
+                  f"scuffed={scuffed_ok}/{SCUFF_TRIES} -> {want}")
+    print(f"\n{len(results) - failures}/{len(results)} QR codes pass: clean decode to the right URL, "
+          f"and at least {SCUFF_PASS}/{SCUFF_TRIES} scuffed variants")
     return failures == 0
 
 

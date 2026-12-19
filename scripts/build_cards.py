@@ -34,6 +34,13 @@ def card_style(cfg, card_no):
     return pats[card_no - 1], fams[(card_no * 5 + 2) % len(fams)]
 
 
+def drive_label(minutes):
+    h, m = divmod(int(minutes), 60)
+    if not h:
+        return f"{m} min"
+    return f"{h} hr {m} min" if m else f"{h} hr"
+
+
 class Card:
     """Draws one card with its top-left corner at (ox, oy_top) in page inches."""
 
@@ -109,7 +116,7 @@ class Card:
         # clue
         self.text(L, 0.98, "YOUR CLUE", f["bold"], 7, pal["deep"], tracking=1.4)
         word = trip["clue_word"]
-        max_w = 2.55 * INCH
+        max_w = (cfg["scratch_zone"]["x"] - cfg["scratch_zone"]["guide_offset"] - 0.2 - L) * INCH
         size = min(34.0, max_w / stringWidth(word, f["black"], 1))
         self.text(L - 0.02, 1.47, word, f["black"], size, ink)
 
@@ -132,8 +139,11 @@ class Card:
 
         for i in range(trip["clocks"]):
             self.icon("clock", ink, ix + i * (isz + gap), rows_y[0], isz)
-        self.text(ix + trip["clocks"] * (isz + gap) + 0.04, rows_y[0] + 0.04,
-                  trip["drive_time"].replace("~", "about ").replace(" away", ""), f["semibold"], 7.6, soft)
+        tx = ix + trip["clocks"] * (isz + gap) + 0.04
+        label = drive_label(trip["drive_minutes"])
+        room = cfg["scratch_zone"]["x"] - cfg["scratch_zone"]["guide_offset"] - 0.1 - tx
+        tsize = min(7.6, room * INCH / stringWidth(label, f["semibold"], 1))
+        self.text(tx, rows_y[0] + 0.04, label, f["semibold"], tsize, soft)
 
         for i, s in enumerate(trip["seasons"]):
             self.icon(s, col[s], ix + i * (isz + gap), rows_y[1], isz)
@@ -189,8 +199,14 @@ class Card:
         pattern, fam = card_style(cfg, card_no)
         pal = col["pastels"][fam]
         c = self.c
+        # Pattern sits inside the same inset rounded panel as the front: inkjets leave the
+        # sheet edge unprinted, so a full bleed would show uneven white strips.
+        ins = cfg["card"]["safe_margin"] - 0.04
         c.saveState()
-        self.clip_to_card()
+        p = c.beginPath()
+        p.roundRect(self.X(ins), self.Y(self.H - ins), (self.W - 2 * ins) * INCH,
+                    (self.H - 2 * ins) * INCH, 0.16 * INCH)
+        c.clipPath(p, stroke=0, fill=0)
         c.setFillColor(hexc(pal["bg"]))
         c.rect(self.X(0), self.Y(self.H), self.W * INCH, self.H * INCH, stroke=0, fill=1)
         getattr(self, f"_pat_{pattern}")(pal)
@@ -295,6 +311,158 @@ def proof(card_no):
     return path, info
 
 
+# ---------------------------------------------------------------------- sheets
+def sheet_order():
+    """Card number for every slot on every sheet, in reading order; None = spare slot."""
+    cfg, data = load_config(), load_data()
+    per = cfg["sheet"]["rows"] * cfg["sheet"]["cols"]
+    nums = [t["card"] for t in sorted(data["trips"], key=lambda t: t["card"])]
+    nums += [None] * (-len(nums) % per)
+    return nums
+
+
+def slot_origin(cfg, col, row):
+    """Top-left of a slot, in page inches measured from the page's bottom-left (PDF space)."""
+    return col * cfg["card"]["width"], cfg["sheet"]["height"] - row * cfg["card"]["height"]
+
+
+def back_slot(cfg, col, row, flip):
+    """Where a card's back must print so it lands behind its front after flipping the sheet.
+
+    short: flip over the short (8.5") edge, left<->right; backs stay upright.
+    long:  flip over the long (11") edge, top<->bottom; backs print rotated 180 so they read upright.
+    """
+    if flip == "short":
+        return cfg["sheet"]["cols"] - 1 - col, row, False
+    return col, cfg["sheet"]["rows"] - 1 - row, True
+
+
+def new_sheet_canvas(path, cfg, fonts, title):
+    c = canvas.Canvas(str(path), pagesize=(cfg["sheet"]["width"] * INCH, cfg["sheet"]["height"] * INCH),
+                      initialFontName=fonts["regular"])
+    c.setTitle(title)
+    c.setAuthor("Wendy's Adventures")
+    return c
+
+
+def draw_rotated_card(c, cfg, fonts, ox, oy_top, rotate, fn):
+    W, H = cfg["card"]["width"], cfg["card"]["height"]
+    c.saveState()
+    if rotate:
+        cx, cy = (ox + W / 2) * INCH, (oy_top - H / 2) * INCH
+        c.translate(cx, cy)
+        c.rotate(180)
+        c.translate(-cx, -cy)
+    fn(Card(c, cfg, fonts, ox, oy_top))
+    c.restoreState()
+
+
+def build_all():
+    cfg, data, fonts = load_config(), load_data(), register_fonts()
+    trips = {t["card"]: t for t in data["trips"]}
+    order = sheet_order()
+    cols, rows = cfg["sheet"]["cols"], cfg["sheet"]["rows"]
+    per = cols * rows
+    sheets = [order[i:i + per] for i in range(0, len(order), per)]
+    report = []
+
+    c = new_sheet_canvas(OUT / "cards_front.pdf", cfg, fonts, "Wendy's Adventures - card fronts (Avery 8387)")
+    for sheet in sheets:
+        for i, num in enumerate(sheet):
+            if num is None:
+                continue
+            col, row = i % cols, i // cols
+            ox, oy = slot_origin(cfg, col, row)
+            report.append((num, Card(c, cfg, fonts, ox, oy).front(trips[num])))
+        c.showPage()
+    c.save()
+
+    for flip in ("short", "long"):
+        c = new_sheet_canvas(OUT / f"cards_back_{flip}-edge.pdf", cfg, fonts,
+                             f"Wendy's Adventures - card backs, flip on {flip} edge (Avery 8387)")
+        for sheet in sheets:
+            for i, num in enumerate(sheet):
+                if num is None:
+                    continue
+                bc, br, rot = back_slot(cfg, i % cols, i // cols, flip)
+                ox, oy = slot_origin(cfg, bc, br)
+                draw_rotated_card(c, cfg, fonts, ox, oy, rot, lambda card, n=num: card.back(n))
+            c.showPage()
+        c.save()
+
+    alignment_test(cfg, fonts)
+    for num, info in report:
+        print(f"card {num:>2}: QR v{info['qr_version']}-{info['qr_error']} {info['qr_modules']} modules "
+              f"({info['module_in'] * 25.4:.2f} mm), title {info['title_size']}pt x{info['title_lines']}")
+    print("wrote cards_front.pdf, cards_back_short-edge.pdf, cards_back_long-edge.pdf, alignment_test.pdf")
+
+
+def alignment_test(cfg, fonts):
+    """Page 1 = front test, page 2 = back test. Print on plain paper first."""
+    W, H = cfg["card"]["width"], cfg["card"]["height"]
+    cols, rows = cfg["sheet"]["cols"], cfg["sheet"]["rows"]
+    col = cfg["colors"]
+    sm = cfg["card"]["safe_margin"]
+    z = cfg["scratch_zone"]
+    letters = "ABCD"
+    c = new_sheet_canvas(OUT / "alignment_test.pdf", cfg, fonts, "Wendy's Adventures - alignment test")
+
+    def card_guides(card, label, sub):
+        cc = card.c
+        # card edge (where the perforation should be) as short corner ticks
+        cc.saveState()
+        cc.setStrokeColor(hexc(col["ink"]))
+        cc.setLineWidth(0.6)
+        for (x, y, dx, dy) in [(0, 0, 1, 1), (W, 0, -1, 1), (0, H, 1, -1), (W, H, -1, -1)]:
+            cc.line(card.X(x + dx * 0.25), card.Y(y), card.X(x + dx * 0.6), card.Y(y))
+            cc.line(card.X(x), card.Y(y + dy * 0.25), card.X(x), card.Y(y + dy * 0.6))
+        # safe area
+        card.rrect(sm - 0.04, sm - 0.04, W - 2 * (sm - 0.04), H - 2 * (sm - 0.04), 0.16,
+                   stroke=col["ink_soft"], lw=0.6, dash=(3, 3))
+        # center crosshair
+        cc.setStrokeColor(hexc(col["berry"]))
+        cc.setLineWidth(0.8)
+        cc.line(card.X(W / 2 - 0.3), card.Y(H / 2), card.X(W / 2 + 0.3), card.Y(H / 2))
+        cc.line(card.X(W / 2), card.Y(H / 2 - 0.3), card.X(W / 2), card.Y(H / 2 + 0.3))
+        cc.circle(card.X(W / 2), card.Y(H / 2), 0.12 * INCH, stroke=1, fill=0)
+        cc.restoreState()
+        card.text(1.55, 2.95, label, fonts["black"], 40, col["ink"], anchor="center")
+        card.text(0.45, 3.55, sub, fonts["semibold"], 7.5, col["ink_soft"])
+
+    # page 1: front test
+    for i in range(cols * rows):
+        cl, rw = i % cols, i // cols
+        ox, oy = slot_origin(cfg, cl, rw)
+        card = Card(c, cfg, fonts, ox, oy)
+
+        def front_guides(card=card, i=i):
+            card_guides(card, letters[i], "FRONT - safe area (dashed), card corners (ticks)")
+            card.rrect(z["x"], z["y"], z["width"], z["height"], z["corner_radius"],
+                       stroke=col["pine"], lw=0.8)
+            card.text(z["x"] + z["width"] / 2, z["y"] + z["height"] / 2 + 0.04, "scratch zone",
+                      fonts["bold"], 8, col["pine"], anchor="center")
+        front_guides()
+    # 1-inch scale square, inside card A's safe area, away from everything else
+    a = Card(c, cfg, fonts, *slot_origin(cfg, 0, 0))
+    a.rrect(0.45, 0.42, 1.0, 1.0, 0, stroke=col["ink"], lw=0.8)
+    a.text(0.95, 0.98, "1 inch", fonts["bold"], 8, col["ink"], anchor="center")
+    a.text(0.45, 1.62, "Measure: this square must be exactly 1\" x 1\".", fonts["semibold"], 7.5, col["ink"])
+    a.text(0.45, 1.76, "Print at 100% / Actual size (no 'fit to page').", fonts["semibold"], 7.5, col["ink"])
+    b = Card(c, cfg, fonts, *slot_origin(cfg, 1, 0))
+    b.text(W - 0.45, 0.62, "TOP EDGE ^  mark this edge with a pencil arrow", fonts["bold"], 7.5, col["berry"],
+           anchor="right")
+    c.showPage()
+
+    # page 2: back test, laid out for a short-edge flip (left<->right, upright)
+    for i in range(cols * rows):
+        bc, br, rot = back_slot(cfg, i % cols, i // cols, "short")
+        ox, oy = slot_origin(cfg, bc, br)
+        draw_rotated_card(c, cfg, fonts, ox, oy, rot,
+                          lambda card, i=i: card_guides(card, letters[i], "BACK - must land on the back of the same-letter card, upright; crosshairs should line up"))
+    c.showPage()
+    c.save()
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--proof", type=int, help="build a single proof card")
@@ -302,4 +470,4 @@ if __name__ == "__main__":
     if a.proof:
         proof(a.proof)
     else:
-        raise SystemExit("Full sheet build comes in phase 4.")
+        build_all()
