@@ -17,15 +17,53 @@ trips:
   - spring
   - fall
   setting: Outdoor & Café
-  front_clue: Trade the car for a smooth waterfront promenade right next door, followed by a warm mug
-    at a nearby café.
+  front_clue: Trade the car for a smooth waterfront promenade right next door, followed by a warm mug at a nearby
+    café.
   clue_word: Meander
-  why_it_fits: Enjoy a flat, paved walk along the Chattahoochee River with benches and river views, paired
-    with a stop at a nearby café for coffee and a break.
+  why_it_fits: Enjoy a flat, paved walk along the Chattahoochee River with benches and river views, paired with
+    a stop at a nearby café for coffee and a break.
   practical_details: Smooth paved path, easy parking access, and plenty of seating along the water.
   geo:
     lat: 32.47869
     lon: -84.99331
+  web:
+    checked: '2026-12-18'
+    intro: An easy, flat stroll beside the Chattahoochee in Uptown Columbus, with the river rushing past and a warm
+      coffee waiting at the end. Go slow, claim a bench, and watch the rafters bounce down the whitewater.
+    maps_query: Chattahoochee RiverWalk, Columbus, GA
+    budget:
+    - label: Parking (RiverCenter Garage)
+      low: 0
+      high: 0
+      note: free public parking
+    - label: Coffee and a pastry
+      low: 12
+      high: 20
+    - label: Lunch in Uptown (optional)
+      low: 25
+      high: 45
+    best_time:
+    - Spring and fall are the prettiest; summer mornings are cooler and calmer.
+    - The RiverWalk is a city park, open every day.
+    - 'Coffee nearby: Fountain City Coffee (1007 Broadway) and Iron Bank Coffee Co. (6 W. 11th St.).'
+    bring:
+    - Comfortable walking shoes
+    - Sunglasses and a hat
+    - A light jacket for the river breeze
+    booking:
+    - text: Nothing to book. Park free at the RiverCenter Garage, 919 Broadway (skip the reserved spaces).
+      url: https://columbusga.gov/metra/Parking/Parking-Areas
+    - text: Walk a few blocks west to the river and pick a direction.
+    - text: Finish with coffee on Broadway.
+    flags:
+    - Uptown parking rules (2-hour street limits) can change; the garage is the easy choice.
+    sources:
+    - name: 'Columbus Parks & Rec: RiverWalk'
+      url: https://parks.columbusga.gov/Recreation/Riverwalk
+    - name: 'METRA: Uptown parking areas'
+      url: https://columbusga.gov/metra/Parking/Parking-Areas
+    - name: 'Uptown Columbus: parking'
+      url: https://www.alwaysuptown.com/parking
 - card: 2
   token: msnapdbm
   title: Pine Mountain Downtown Mural Scavenger Hunt
@@ -44,15 +82,52 @@ trips:
   - fall
   - winter
   setting: Outdoor Town Stroll
-  front_clue: Play detective in a charming neighboring town where oversized wall art hides in plain sight
-    between cozy storefronts.
+  front_clue: Play detective in a charming neighboring town where oversized wall art hides in plain sight between
+    cozy storefronts.
   clue_word: Sleuth
-  why_it_fits: Take a relaxed, self-paced tour spotting colorful murals and historic details around Pine
-    Mountain's small downtown blocks without steep climbs or long stretches on your feet.
+  why_it_fits: Take a relaxed, self-paced tour spotting colorful murals and historic details around Pine Mountain's
+    small downtown blocks without steep climbs or long stretches on your feet.
   practical_details: Flat sidewalks, close street/lot parking, and easy stops at local shops and cafes.
   geo:
     lat: 32.86485
     lon: -84.8541
+  web:
+    checked: '2026-12-18'
+    intro: 'A small-town treasure hunt: Pine Mountain''s downtown hides a handful of big, bright murals between
+      the shops, each with little secrets painted in. Grab the map, wander at your own pace, and reward yourself
+      with a treat.'
+    maps_query: Pine Mountain Visitor Center, 101 E Broad St, Pine Mountain, GA
+    budget:
+    - label: Mural map from the Visitor Center
+      low: 0
+      high: 0
+    - label: Guided mural walk (optional, $10 each)
+      low: 0
+      high: 20
+    - label: Snack or lunch downtown
+      low: 20
+      high: 40
+    best_time:
+    - Good any time of year; pick a mild, dry day.
+    - Start at the Visitor Center, 101 E. Broad St., for the brochure.
+    - The guided 'Beautiful Murals' walk lasts about an hour and starts at the Visitor Center.
+    bring:
+    - Comfortable shoes
+    - Your phone for photos
+    - A little cash for shops
+    booking:
+    - text: Pick up the free mural brochure at the Pine Mountain Visitor Center (706-663-4000).
+      url: https://pinemountain.org/?attraction=murals-of-pine-mountain
+    - text: 'Optional: book the guided ''Beautiful Murals'' walk.'
+      url: https://www.ticketsignup.io/TicketEvent/BeautifulMurals
+    flags:
+    - Sources disagree on the count (seven vs. nine murals).
+    - The railroad 'Trains' mural is faded and being restored.
+    sources:
+    - name: 'Pine Mountain Tourism: Murals of Pine Mountain'
+      url: https://pinemountain.org/?attraction=murals-of-pine-mountain
+    - name: Beautiful Murals walking tour
+      url: https://www.ticketsignup.io/TicketEvent/BeautifulMurals
 - card: 3
   token: 9stq7jbz
   title: The Columbus Museum & Sculpture Garden
@@ -71,15 +146,43 @@ trips:
   - fall
   - winter
   setting: Indoor & Garden
-  front_clue: Step inside cool, quiet galleries of American creativity, then wander past outdoor sculptures
-    without breaking a sweat.
+  front_clue: Step inside cool, quiet galleries of American creativity, then wander past outdoor sculptures without
+    breaking a sweat.
   clue_word: Muse
-  why_it_fits: Wander air-conditioned galleries featuring American art and regional history, plus easy
-    outdoor garden paths at your own pace.
+  why_it_fits: Wander air-conditioned galleries featuring American art and regional history, plus easy outdoor garden
+    paths at your own pace.
   practical_details: Step-free museum access, benches throughout, and convenient parking right outside.
   geo:
     lat: 32.46717
     lon: -84.97415
+  web:
+    checked: '2026-12-18'
+    intro: Cool, quiet galleries full of American art and regional history, freshly renovated, with a garden path
+      outside when you want some air. And it's free, so you can stay as long or as little as you like.
+    maps_query: The Columbus Museum, 1251 Wynnton Rd, Columbus, GA
+    budget:
+    - label: Admission
+      low: 0
+      high: 0
+      note: always free
+    - label: Lunch nearby
+      low: 25
+      high: 45
+    best_time:
+    - Any season; it's indoors and air-conditioned.
+    - Tue, Wed, Fri, Sat 10-5; Thu 10-8; Sun 1-5; closed Mondays.
+    - Thursday evenings are quieter for an after-work visit.
+    bring:
+    - A light sweater (galleries run cool)
+    booking:
+    - text: Nothing to book. Check hours and current exhibitions before you go.
+      url: https://comuga.org/
+    - text: 'Questions: 706-748-2562.'
+    flags:
+    - Hours are from the museum's late-2025 schedule; no 2026 holiday notice was found.
+    sources:
+    - name: The Columbus Museum
+      url: https://comuga.org/
 - card: 4
   token: gyxz9ax8
   title: Roosevelt’s Little White House & Museum
@@ -98,8 +201,8 @@ trips:
   - fall
   - winter
   setting: Historic Indoor/Outdoor
-  front_clue: Visit the peaceful Georgia sanctuary where a U.S. president came to rest, recover, and escape
-    the weight of the world.
+  front_clue: Visit the peaceful Georgia sanctuary where a U.S. president came to rest, recover, and escape the
+    weight of the world.
   clue_word: Retreat
   why_it_fits: Step into Franklin D. Roosevelt’s historic retreat and museum to see preserved rooms, memorabilia,
     and grounds with minimal strain.
@@ -107,6 +210,36 @@ trips:
   geo:
     lat: 32.8817
     lon: -84.68617
+  web:
+    checked: '2026-12-18'
+    intro: Step into the cozy six-room cottage where Franklin D. Roosevelt came to rest and recharge, kept just
+      as he left it. The museum next door tells the story of the springs, the polio years, and the president who
+      loved this little town.
+    maps_query: Roosevelt's Little White House, 401 Little White House Rd, Warm Springs, GA
+    budget:
+    - label: Admission for two
+      low: 19.5
+      high: 26
+      note: $13 adult, $9.75 age 62+
+    - label: Lunch in Warm Springs
+      low: 25
+      high: 40
+    best_time:
+    - Open daily, 9:00-4:45.
+    - Spring and fall are lovely for the grounds; the museum is indoors year-round.
+    bring:
+    - Comfortable shoes for the short walks between buildings
+    booking:
+    - text: No reservation needed; pay at the museum desk.
+      url: https://gastateparks.org/LittleWhiteHouse
+    - text: Add lunch on Warm Springs' little main street.
+    flags:
+    - Prices and hours come from Explore Georgia's listing; confirm on the state park page.
+    sources:
+    - name: 'Georgia State Parks: Little White House'
+      url: https://gastateparks.org/LittleWhiteHouse
+    - name: Explore Georgia listing
+      url: https://exploregeorgia.org/warm-springs/general/historic-sites-trails-tours/roosevelts-little-white-house-state-historic-site
 - card: 5
   token: jysyy3bz
   title: Sweetland Amphitheatre Concert or Movie Night
@@ -124,15 +257,49 @@ trips:
   - summer
   - fall
   setting: Evening Outdoor Venue
-  front_clue: Settle in under the evening sky for live music or a big-screen classic at an open-air bowl
-    built for relaxing.
+  front_clue: Settle in under the evening sky for live music or a big-screen classic at an open-air bowl built for
+    relaxing.
   clue_word: Encore
-  why_it_fits: Catch an evening concert or outdoor movie in a lively open-air venue where you can settle
-    in and enjoy the show without rushing.
+  why_it_fits: Catch an evening concert or outdoor movie in a lively open-air venue where you can settle in and
+    enjoy the show without rushing.
   practical_details: Paved walkways, reserved seating options, and concessions on-site.
   geo:
     lat: 33.04486
     lon: -85.03254
+  web:
+    checked: '2026-12-18'
+    intro: A warm evening, a big open-air stage, and nothing to do but sit back and enjoy the show. LaGrange's amphitheater
+      pulls in surprisingly big names, from country to classic rock.
+    maps_query: Sweetland Amphitheatre, 110 Smith St, LaGrange, GA
+    budget:
+    - label: Tickets for two
+      low: 90
+      high: 160
+      note: 2026 shows listed from about $48-59 each
+    - label: Food and drinks
+      low: 20
+      high: 45
+    best_time:
+    - Concert season runs spring through fall.
+    - The 2027 lineup usually appears in early spring; 2026 brought shows from April to October.
+    - Free parking on site, with accessible spaces near the entrance; arrive early.
+    bring:
+    - A light layer for after sunset
+    - Bug spray
+    - Check the venue's bag policy before you go
+    booking:
+    - text: See upcoming shows at Sweetland.
+      url: https://songkick.com/venues/3258529-sweetland-amphitheatre-at-boyd-park
+    - text: Buy through the official ticket seller (usually Ticketmaster) rather than a resale site.
+    - text: 'Questions: 706-298-5434.'
+    flags:
+    - No 2026 outdoor movie series was found; plan around a concert.
+    - The 2027 season isn't announced yet.
+    sources:
+    - name: 'Songkick: Sweetland Amphitheatre'
+      url: https://songkick.com/venues/3258529-sweetland-amphitheatre-at-boyd-park
+    - name: 'Explore Georgia: Sweetland Amphitheatre'
+      url: https://exploregeorgia.org/lagrange/arts-culture/music/sweetland-amphitheatre-lagrange
 - card: 6
   token: rue4ejy2
   title: Wild Leap Brew Co. Tasting & Courtyard Hangout
@@ -151,15 +318,45 @@ trips:
   - fall
   - winter
   setting: Indoor/Courtyard
-  front_clue: Pull up a chair in a lively courtyard to sample small-batch local pours and unwind with
-    zero agenda.
+  front_clue: Pull up a chair in a lively courtyard to sample small-batch local pours and unwind with zero agenda.
   clue_word: Cheers
-  why_it_fits: Sample small-batch craft beers or non-alcoholic options and relax in the courtyard or taproom
-    for an easygoing afternoon or evening.
+  why_it_fits: Sample small-batch craft beers or non-alcoholic options and relax in the courtyard or taproom for
+    an easygoing afternoon or evening.
   practical_details: Flat entry, ample seating, and casual food/drink options on-site.
   geo:
     lat: 33.03488
     lon: -85.03134
+  web:
+    checked: '2026-12-18'
+    intro: Pull up a chair in a lively downtown courtyard and sip something small-batch, whether that's beer, cider,
+      a slushie, or a glass of wine. No agenda, just a relaxed afternoon in LaGrange.
+    maps_query: Wild Leap Brew Co, 308 Main St, LaGrange, GA
+    budget:
+    - label: Drinks for two
+      low: 20
+      high: 35
+    - label: Food truck bites
+      low: 20
+      high: 30
+    best_time:
+    - Mon-Wed 3-9, Thu 3-10, Fri-Sat 3-11, Sun 12:30-8 (per Explore Georgia).
+    - Weekends usually bring food trucks.
+    - A weekday late afternoon is the calmest time.
+    bring:
+    - Photo ID
+    - A designated driver plan
+    booking:
+    - text: Nothing to book. Check today's hours first.
+      url: https://wildleap.com/
+    - text: Walk downtown LaGrange afterward.
+    flags:
+    - Listings disagree on opening times; check before you go.
+    - There's no full kitchen, just a food truck.
+    sources:
+    - name: Wild Leap Brew Co.
+      url: https://wildleap.com/
+    - name: 'Explore Georgia: Wild Leap LaGrange'
+      url: https://exploregeorgia.org/lagrange/food-drink/wineries-breweries-distilleries/wild-leap-lagrange
 - card: 7
   token: na7zb4kd
   title: Springer Opera House Live Theatre Show
@@ -178,16 +375,45 @@ trips:
   - fall
   - winter
   setting: Indoor Evening
-  front_clue: Take your seats inside Georgia's historic State Theatre for a night of live drama, comedy,
-    or music.
+  front_clue: Take your seats inside Georgia's historic State Theatre for a night of live drama, comedy, or music.
   clue_word: Bravo
-  why_it_fits: Dress up or keep it casual for a live stage performance inside Georgia's historic State
-    Theatre, offering big entertainment with seated comfort.
-  practical_details: Indoor theater seating, elevator/accessible options depending on seating tier, and
-    nearby downtown dining.
+  why_it_fits: Dress up or keep it casual for a live stage performance inside Georgia's historic State Theatre,
+    offering big entertainment with seated comfort.
+  practical_details: Indoor theater seating, elevator/accessible options depending on seating tier, and nearby downtown
+    dining.
   geo:
     lat: 32.46504
     lon: -84.99137
+  web:
+    checked: '2026-12-18'
+    intro: Georgia's official State Theatre is a gorgeous 1871 jewel box, and a night here feels like an occasion.
+      Dress up or don't, settle into your seat, and let a live musical or play carry you away.
+    maps_query: Springer Opera House, 103 10th St, Columbus, GA
+    budget:
+    - label: Tickets for two
+      low: 80
+      high: 165
+      note: about $40-82 each, by show and seat
+    - label: Dinner downtown
+      low: 40
+      high: 75
+    best_time:
+    - The 2026-27 season runs through spring 2027 (it opened with Dreamgirls in September).
+    - 'Box office: Tue-Fri 10-5:30, 706-327-3688.'
+    - Senior, military and first-responder discounts are offered.
+    bring:
+    - A light sweater for the theater
+    booking:
+    - text: Pick a show and seats.
+      url: https://www.springeroperahouse.org/springerproductions
+    - text: For an aisle or step-free seat, call the box office at 706-327-3688.
+    - text: Book dinner downtown before the show.
+    flags:
+    - Price range is from third-party listings; the box office has the real numbers.
+    - Elevator access depends on the seating level.
+    sources:
+    - name: 'Springer Opera House: tickets'
+      url: https://www.springeroperahouse.org/springerproductions
 - card: 8
   token: ukqhayvn
   title: Harriott II Riverboat Sunset Dinner Cruise
@@ -205,16 +431,47 @@ trips:
   - summer
   - fall
   setting: On the River
-  front_clue: Let someone else steer while you enjoy dinner and golden-hour reflections across a calm,
-    wide river.
+  front_clue: Let someone else steer while you enjoy dinner and golden-hour reflections across a calm, wide river.
   clue_word: Ahoy
-  why_it_fits: Trade driving and walking for calm Alabama River views at golden hour, with a sit-down
-    meal aboard a classic paddle-wheel riverboat.
-  practical_details: Board through the Riverfront Park tunnel entrance; seated dining throughout and river
-    views as dusk settles. Montgomery is on Central Time.
+  why_it_fits: Trade driving and walking for calm Alabama River views at golden hour, with a sit-down meal aboard
+    a classic paddle-wheel riverboat.
+  practical_details: Board through the Riverfront Park tunnel entrance; seated dining throughout and river views
+    as dusk settles. Montgomery is on Central Time.
   geo:
     lat: 32.38252
     lon: -86.31278
+  web:
+    checked: '2026-12-18'
+    intro: Board a classic paddle-wheel riverboat in Montgomery and drift down the Alabama River as the sun goes
+      gold. Dinner is served on board, the views do the rest, and there's no walking beyond the gangway.
+    maps_query: Harriott II Riverboat, Riverfront Park, 355 Commerce St, Montgomery, AL
+    budget:
+    - label: Dinner cruise tickets for two
+      low: 130
+      high: 150
+      note: 'past listings: $65 per adult'
+    - label: Parking downtown
+      low: 0
+      high: 10
+    best_time:
+    - Dinner cruises have run Friday evenings March-October (board 4:30, sail 5-7) and Saturdays in June-July.
+    - Montgomery is on Central Time, an hour behind home.
+    - Board through the tunnel entrance at Riverfront Park.
+    bring:
+    - A light jacket for the breeze on deck
+    - Your printed or phone tickets
+    booking:
+    - text: Check the 2027 cruise calendar and buy tickets at least 48 hours ahead.
+      url: https://www.funinmontgomery.com/riverboat/harriott-ii-riverboat/ticket-information
+    - text: 'Questions: 334-625-2100.'
+    flags:
+    - The 2027 schedule and prices weren't posted yet; the times and $65 price on this page are from past seasons.
+    - Tickets are non-refundable, and a cruise can be cancelled if fewer than 35 people book.
+    sources:
+    - name: 'City of Montgomery: Harriott II tickets'
+      url: https://www.funinmontgomery.com/riverboat/harriott-ii-riverboat/ticket-information
+    - name: 'City of Montgomery: Harriott II'
+      url: https://www.funinmontgomery.com/riverboat/harriott-ii-riverboat
 - card: 9
   token: avsatm3f
   title: Spa Day at The Spa at Callaway Gardens
@@ -233,15 +490,50 @@ trips:
   - fall
   - winter
   setting: Indoor Luxury
-  front_clue: Leave your phone on silent for an afternoon of warm steam, quiet lounges, and head-to-toe
-    pampering right in our backyard.
+  front_clue: Leave your phone on silent for an afternoon of warm steam, quiet lounges, and head-to-toe pampering
+    right in our backyard.
   clue_word: Pampered
-  why_it_fits: Unwind with dedicated relaxation time, soothing treatments, and quiet downtime close to
-    home.
+  why_it_fits: Unwind with dedicated relaxation time, soothing treatments, and quiet downtime close to home.
   practical_details: Calm indoor spa environment, lounge seating, and an unhurried pace.
   geo:
     lat: 32.82978
     lon: -84.85623
+  web:
+    checked: '2026-12-18'
+    intro: 'Phone on silent, robe on, and nowhere to be: an afternoon at the spa tucked under Callaway''s lodge.
+      Book a treatment, then linger in the sauna, steam room and quiet lounge for as long as you like.'
+    maps_query: The Spa at Callaway, 4500 Southern Pine Dr, Pine Mountain, GA
+    budget:
+    - label: Two 50-minute massages
+      low: 330
+      high: 360
+      note: $165 Swedish each, or $360 side-by-side
+    - label: 25% service fee (includes tip)
+      low: 83
+      high: 90
+    - label: Lunch at the resort
+      low: 30
+      high: 50
+    best_time:
+    - Any time of year; the spa is indoors.
+    - Open Sun-Thu 9:30-4:00, Fri-Sat 9:30-6:00.
+    - Your appointment includes the eucalyptus steam room, dry sauna, showers and meditation lounge.
+    bring:
+    - Nothing! Robes, sandals and lockers are provided.
+    - Arrive 30 minutes early to check in and enjoy the amenities
+    booking:
+    - text: Look over the spa menu (massages, facials, the Himalayan salt room).
+      url: https://www.callawayresort.com/experience/the-spa-at-callaway/
+    - text: Book online, or call 706-663-5125. Ask for 'A Massage TWO Remember' to be side by side.
+    - text: Cancel or reschedule at least 24 hours ahead to avoid being charged.
+    flags:
+    - Callaway Gardens now goes by Callaway Resort & Gardens (callawayresort.com).
+    - Prices are from the spa's August 2024 menu and may have gone up.
+    sources:
+    - name: The Spa at Callaway
+      url: https://www.callawayresort.com/experience/the-spa-at-callaway/
+    - name: Spa service menu (Aug 2024)
+      url: https://hfe.widen.net/s/r92g9qjn5v/cg24_general_spaservicesmenu_20240827
 - card: 10
   token: 4h6qkvqj
   title: Jimmy Carter National Historical Park & Plains Town Walk
@@ -258,15 +550,51 @@ trips:
   - spring
   - fall
   setting: Historic Small Town
-  front_clue: Take a slow-paced drive south to a sleepy railroad town famous for peanuts, front-porch
-    charm, and presidential roots.
+  front_clue: Take a slow-paced drive south to a sleepy railroad town famous for peanuts, front-porch charm, and
+    presidential roots.
   clue_word: Whistlestop
-  why_it_fits: Explore small-town history connected to the 39th U.S. president with short, manageable
-    stops along Plains' quiet streets and historic sites.
+  why_it_fits: Explore small-town history connected to the 39th U.S. president with short, manageable stops along
+    Plains' quiet streets and historic sites.
   practical_details: Mostly level ground, compact town layout, and easy parking near main stops.
   geo:
     lat: 32.02672
     lon: -84.43225
+  web:
+    checked: '2026-12-18'
+    intro: A slow drive south to a tiny railroad town with a giant story. See the depot that was Jimmy Carter's
+      campaign headquarters, his old high school, and the farm where he grew up, all free and all easy on the feet.
+    maps_query: Jimmy Carter National Historical Park Visitor Center, 300 N Bond St, Plains, GA
+    budget:
+    - label: Admission
+      low: 0
+      high: 0
+      note: free
+    - label: Lunch in Plains
+      low: 20
+      high: 35
+    - label: Peanut treats from town
+      low: 5
+      high: 15
+    best_time:
+    - 'Visitor center (Plains High School), depot and boyhood farm: daily 10-5 Eastern.'
+    - 'Carter Gardens: 10-4. The Carter Home itself stays closed to visitors.'
+    - Spring and fall are nicest for the farm.
+    bring:
+    - Comfortable shoes
+    - Water and a hat for the farm
+    booking:
+    - text: Nothing to book. Start at the visitor center for a map.
+      url: https://www.nps.gov/jica/planyourvisit/hours.htm
+    - text: 'Questions: 229-824-4104, ext. 0.'
+    flags:
+    - The park says hours can change with staffing and seasons.
+    sources:
+    - name: 'NPS: hours and seasons'
+      url: https://www.nps.gov/jica/planyourvisit/hours.htm
+    - name: 'NPS: basic information'
+      url: https://www.nps.gov/jica/planyourvisit/basicinfo.htm
+    - name: 'NPS: fees'
+      url: https://www.nps.gov/jica/planyourvisit/fees.htm
 - card: 11
   token: qmcgtsy7
   title: Peachtree City Golf Cart Path Rental & Lakeside Lunch
@@ -283,15 +611,48 @@ trips:
   - spring
   - fall
   setting: Outdoor & Lakeside
-  front_clue: Ditch the hiking boots for four small wheels and 100 miles of winding cart paths leading
-    straight to a lakeside lunch.
+  front_clue: Ditch the hiking boots for four small wheels and 100 miles of winding cart paths leading straight
+    to a lakeside lunch.
   clue_word: Joyride
-  why_it_fits: Cruise Peachtree City’s famous multi-use cart paths instead of walking long distances,
-    stopping by the water or town center for lunch.
+  why_it_fits: Cruise Peachtree City’s famous multi-use cart paths instead of walking long distances, stopping by
+    the water or town center for lunch.
   practical_details: Smooth paved paths, seated cart ride, and plenty of lunch spots along the route.
   geo:
     lat: 33.39755
     lon: -84.58983
+  web:
+    checked: '2026-12-18'
+    intro: Peachtree City has about 100 miles of cart paths winding through the woods and around the lakes, so leave
+      the walking shoes and take the wheel. Putter along, stop wherever looks nice, and end up lakeside for lunch.
+    maps_query: Peachtree City, GA
+    budget:
+    - label: Golf cart rental (one day)
+      low: 75
+      high: 150
+      note: 4-seaters listed $75-99/day in 2026
+    - label: Lakeside lunch
+      low: 30
+      high: 50
+    best_time:
+    - Spring and fall are perfect cart weather.
+    - Weekday mornings have the quietest paths.
+    bring:
+    - Driver's license (renters are usually 21+)
+    - Sunscreen and a hat
+    - A credit card for the deposit
+    booking:
+    - text: Read up on the paths and lakes.
+      url: https://exploregeorgia.org/peachtree-city/outdoors-nature/trails-tours/golf-cart-paths-through-peachtree-city
+    - text: Reserve a cart from a local rental shop a few days ahead and ask about delivery.
+    - text: 'Or let someone else drive: book a guided cart tour.'
+      url: https://exploregeorgia.org/peachtree-city/outdoors-nature/trails-tours/peachtree-city-cart-tours
+    flags:
+    - Rental prices come from listing sites (March 2026); confirm with the shop.
+    sources:
+    - name: 'Explore Georgia: Peachtree City cart paths'
+      url: https://exploregeorgia.org/peachtree-city/outdoors-nature/trails-tours/golf-cart-paths-through-peachtree-city
+    - name: 'Explore Georgia: Peachtree City Cart Tours'
+      url: https://exploregeorgia.org/peachtree-city/outdoors-nature/trails-tours/peachtree-city-cart-tours
 - card: 12
   token: 2x95qbyq
   title: Senoia Walking Dead Film Tour & Main Street Boutiques
@@ -310,15 +671,48 @@ trips:
   - fall
   - winter
   setting: Small Town & Shops
-  front_clue: Stroll a picturesque Main Street that doubled as a famous post-apocalyptic TV backdrop—minus
-    the zombies, plus great boutiques.
+  front_clue: Stroll a picturesque Main Street that doubled as a famous post-apocalyptic TV backdrop—minus the zombies,
+    plus great boutiques.
   clue_word: Backlot
-  why_it_fits: Spot recognizable filming locations and browse independent shops along Senoia’s compact
-    downtown with flexible breaks whenever you want.
+  why_it_fits: Spot recognizable filming locations and browse independent shops along Senoia’s compact downtown
+    with flexible breaks whenever you want.
   practical_details: Sidewalks and small-town storefronts close together, with cafes to rest between stops.
   geo:
     lat: 33.30117
     lon: -84.554
+  web:
+    checked: '2026-12-18'
+    intro: Senoia's storybook Main Street spent years on TV as a famous zombie town, and fans still come to spot
+      the scenes. Take a guided stroll, then browse the boutiques and cafés at your own pace.
+    maps_query: Main Street, Senoia, GA
+    budget:
+    - label: Guided walking tour for two
+      low: 50
+      high: 80
+      note: $25-40 each, by company
+    - label: Lunch on Main Street
+      low: 30
+      high: 50
+    best_time:
+    - Year-round; weekdays are quieter.
+    - Downtown is compact, with cafés for rest stops between shops.
+    bring:
+    - Comfortable shoes
+    - Your phone for photos
+    booking:
+    - text: Book a walking tour (Georgia Tour Company, about $25 each).
+      url: https://www.exploregeorgia.org/senoia/arts-culture/cultural-trails-tours/georgia-tour-company
+    - text: Or try Walkin' Dead Tours (Classic tour about $30).
+      url: https://www.exploregeorgia.org/senoia/outdoors-nature/trails-tours/walkin-dead-tours-events-haralson
+    - text: Or skip the tour and simply wander Main Street.
+    flags:
+    - Tour prices come from listings without a 2026 date.
+    - Filming has ended, and some sets have changed since the show.
+    sources:
+    - name: 'Explore Georgia: Georgia Tour Company'
+      url: https://www.exploregeorgia.org/senoia/arts-culture/cultural-trails-tours/georgia-tour-company
+    - name: 'Explore Georgia: Walkin'' Dead Tours'
+      url: https://www.exploregeorgia.org/senoia/outdoors-nature/trails-tours/walkin-dead-tours-events-haralson
 - card: 13
   token: yj84tr9h
   title: Museum of Aviation at Robins AFB
@@ -337,15 +731,40 @@ trips:
   - fall
   - winter
   setting: Indoor Hangars
-  front_clue: Walk beneath the wings of Cold War jets and historic warbirds inside massive climate-controlled
-    hangars.
+  front_clue: Walk beneath the wings of Cold War jets and historic warbirds inside massive climate-controlled hangars.
   clue_word: Wingspan
-  why_it_fits: Tour hangars filled with historic aircraft and aviation exhibits indoors where you can
-    move easily between displays and take breaks.
+  why_it_fits: Tour hangars filled with historic aircraft and aviation exhibits indoors where you can move easily
+    between displays and take breaks.
   practical_details: Large indoor spaces, level floors, and plenty of room to pace your visit.
   geo:
     lat: 32.59186
     lon: -83.58687
+  web:
+    checked: '2026-12-18'
+    intro: Stroll beneath the wings of Cold War jets and World War II warbirds in huge, climate-controlled hangars.
+      It's one of the largest aviation museums in the country, and it's free.
+    maps_query: Museum of Aviation, 1942 Heritage Blvd, Robins AFB, GA
+    budget:
+    - label: Admission and parking
+      low: 0
+      high: 0
+      note: free
+    - label: Lunch nearby
+      low: 25
+      high: 40
+    best_time:
+    - Mon-Sat 9-5, Sun 1-5.
+    - Closed New Year's Day, Easter, Thanksgiving and Christmas; closes at 1 pm Christmas Eve and New Year's Eve.
+    - Good any season, since it's mostly indoors.
+    bring:
+    - Comfortable shoes (the hangars are big)
+    booking:
+    - text: Nothing to book. Check hours before you go.
+      url: https://museumofaviation.org/visit/hours-guidelines/
+    flags: []
+    sources:
+    - name: 'Museum of Aviation: hours and guidelines'
+      url: https://museumofaviation.org/visit/hours-guidelines/
 - card: 14
   token: e7jpagx6
   title: Atlanta Botanical Garden
@@ -362,15 +781,50 @@ trips:
   - spring
   - fall
   setting: Gardens & Conservatory
-  front_clue: Escape into an urban oasis of towering glass conservatories, vibrant blooms, and shaded
-    canopy walks.
+  front_clue: Escape into an urban oasis of towering glass conservatories, vibrant blooms, and shaded canopy walks.
   clue_word: Bloom
-  why_it_fits: Stroll through themed plant collections and conservatory spaces with a mix of paved paths
-    and gentle garden slopes.
+  why_it_fits: Stroll through themed plant collections and conservatory spaces with a mix of paved paths and gentle
+    garden slopes.
   practical_details: Mobility 2—mostly even walkways with some gradual grade changes and resting benches.
   geo:
     lat: 33.79108
     lon: -84.37323
+  web:
+    checked: '2026-12-18'
+    intro: 'Thirty acres of blooms right in Midtown Atlanta: glass conservatories full of orchids, a canopy walk
+      through the treetops, and something flowering every season. Wander, sit, and smell everything.'
+    maps_query: Atlanta Botanical Garden, 1345 Piedmont Ave NE, Atlanta, GA
+    budget:
+    - label: Admission for two
+      low: 54
+      high: 64
+      note: about $26.95-31.95 each
+    - label: Parking (SAGE garage)
+      low: 10
+      high: 25
+    - label: Lunch at the garden or Midtown
+      low: 30
+      high: 50
+    best_time:
+    - Spring (tulips and azaleas) and fall are spectacular.
+    - Hours change by season; it's typically open Tue-Sun and closed most Mondays.
+    - Garden Lights, Holiday Nights runs mid-November to mid-January (separate ticket).
+    bring:
+    - Comfortable shoes
+    - A hat and water in warm months
+    booking:
+    - text: Buy date-specific tickets online (saves up to $2 each).
+      url: https://atlantabg.org/tickets/
+    - text: Park in the SAGE garage off Piedmont Ave, levels 4-6.
+      url: https://atlantabg.org/plan-your-visit/
+    flags:
+    - Ticket prices vary by day; check the live price.
+    - Allow extra drive time for Atlanta traffic.
+    sources:
+    - name: 'Atlanta Botanical Garden: tickets'
+      url: https://atlantabg.org/tickets/
+    - name: 'Atlanta Botanical Garden: plan your visit'
+      url: https://atlantabg.org/plan-your-visit/
 - card: 15
   token: cfebhbem
   title: Fernbank Museum of Natural History & WildWoods
@@ -389,16 +843,47 @@ trips:
   - fall
   - winter
   setting: Museum & Woodland
-  front_clue: Meet prehistoric giants indoors before stepping out onto elevated forest walkways tucked
-    inside the city.
+  front_clue: Meet prehistoric giants indoors before stepping out onto elevated forest walkways tucked inside the
+    city.
   clue_word: Roar
-  why_it_fits: Pair indoor natural history exhibits with an outdoor walk through WildWoods for a varied
-    day trip in Atlanta.
-  practical_details: Mobility 2—indoor museum floors plus natural woodland paths with gentle elevation
-    shifts.
+  why_it_fits: Pair indoor natural history exhibits with an outdoor walk through WildWoods for a varied day trip
+    in Atlanta.
+  practical_details: Mobility 2—indoor museum floors plus natural woodland paths with gentle elevation shifts.
   geo:
     lat: 33.77393
     lon: -84.32784
+  web:
+    checked: '2026-12-18'
+    intro: Say hello to the giant dinosaurs in the great hall, then step outside onto WildWoods' wooden walkways
+      through an old-growth city forest. Half museum, half nature walk, all wonder.
+    maps_query: Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA
+    budget:
+    - label: Admission for two
+      low: 50
+      high: 65
+      note: check the live price
+    - label: Lunch at the museum café
+      low: 25
+      high: 40
+    best_time:
+    - Open daily 10-5; the forest trails close at 4:30.
+    - Seniors (65+) get an extra $1 off on Tuesdays.
+    - Spring and fall are best for the outdoor WildWoods.
+    bring:
+    - Comfortable shoes for the woodland paths
+    booking:
+    - text: Buy tickets online for the best price.
+      url: https://fernbankmuseum.org/visit/get-tickets
+    - text: Check accessibility details for the trails.
+      url: https://fernbankmuseum.org/visit/plan-your-visit/accessibility
+    flags:
+    - Fernbank's online prices vary by date and couldn't be pinned down; the budget is an estimate.
+    - Allow extra drive time for Atlanta traffic.
+    sources:
+    - name: 'Fernbank: get tickets'
+      url: https://fernbankmuseum.org/visit/get-tickets
+    - name: 'Fernbank: plan your visit'
+      url: https://fernbankmuseum.org/visit/plan-your-visit/
 - card: 16
   token: 6jemv5up
   title: Ponce City Market Food Hall & Skyline Park
@@ -417,15 +902,51 @@ trips:
   - fall
   - winter
   setting: Food Hall & Rooftop
-  front_clue: Graze your way through an iconic brick warehouse turned culinary playground, then take the
-    elevator up for skyline views.
+  front_clue: Graze your way through an iconic brick warehouse turned culinary playground, then take the elevator
+    up for skyline views.
   clue_word: Graze
-  why_it_fits: Sample food stalls, browse shops inside the historic building, and head up to the roof
-    for games, views, and an easy hangout.
+  why_it_fits: Sample food stalls, browse shops inside the historic building, and head up to the roof for games,
+    views, and an easy hangout.
   practical_details: Elevators, indoor seating, and lots of food/rest options under one roof.
   geo:
     lat: 33.77244
     lon: -84.3652
+  web:
+    checked: '2026-12-18'
+    intro: Graze your way through a grand old brick warehouse turned food hall, with dozens of stalls under one
+      roof. Then ride the elevator to the rooftop for skyline views and a round of old-fashioned games.
+    maps_query: Ponce City Market, 675 Ponce De Leon Ave NE, Atlanta, GA
+    budget:
+    - label: Food hall lunch for two
+      low: 30
+      high: 60
+    - label: Rooftop admission for two
+      low: 20
+      high: 44
+      note: $10-22 each, by day and pass
+    - label: Parking
+      low: 6
+      high: 12
+      note: from $3 the first hour
+    best_time:
+    - Year-round; the food hall is indoors.
+    - 'Rooftop hours: Mon-Thu 3-10, Fri 3-midnight, Sat 11-midnight, Sun 11-9.'
+    - Weekday afternoons are least crowded.
+    bring:
+    - An appetite!
+    - A layer for the rooftop breeze
+    booking:
+    - text: Check rooftop hours and buy tickets.
+      url: https://poncecityroof.com/visit
+    - text: Pay for parking on arrival.
+      url: https://poncecitymarket.com/getting-here
+    flags:
+    - The rooftop's own pages list different prices; check before you go.
+    sources:
+    - name: 'Ponce City Roof: plan your visit'
+      url: https://poncecityroof.com/visit
+    - name: 'Ponce City Market: getting here'
+      url: https://poncecitymarket.com/getting-here
 - card: 17
   token: pntf5zcy
   title: High Museum of Art
@@ -444,16 +965,49 @@ trips:
   - fall
   - winter
   setting: Indoor Art Museum
-  front_clue: Wander sun-drenched white ramps and quiet galleries filled with world-class art, photography,
-    and design.
+  front_clue: Wander sun-drenched white ramps and quiet galleries filled with world-class art, photography, and
+    design.
   clue_word: Masterpiece
-  why_it_fits: Enjoy modern, classic, and photography exhibitions across bright, quiet galleries at your
-    own speed.
-  practical_details: Climate-controlled indoor galleries, elevator access across levels, and seating in
-    exhibition areas.
+  why_it_fits: Enjoy modern, classic, and photography exhibitions across bright, quiet galleries at your own speed.
+  practical_details: Climate-controlled indoor galleries, elevator access across levels, and seating in exhibition
+    areas.
   geo:
     lat: 33.78955
     lon: -84.38627
+  web:
+    checked: '2026-12-18'
+    intro: Bright white ramps, quiet galleries and world-class art, from old masters to modern photography. Take
+      the elevator, find a bench in front of something wonderful, and stay a while.
+    maps_query: High Museum of Art, 1280 Peachtree St NE, Atlanta, GA
+    budget:
+    - label: Admission for two
+      low: 47
+      high: 52
+      note: $23.50 each plus fees
+    - label: Parking (Arts Center garage)
+      low: 18
+      high: 25
+    - label: Lunch in Midtown
+      low: 30
+      high: 50
+    best_time:
+    - Tue-Sat 10-5, Sun 12-5, closed Mondays; last tickets an hour before closing.
+    - Admission is free on the second Sunday of each month (UPS Second Sunday).
+    - Closed Thanksgiving, Christmas and New Year's Day.
+    bring:
+    - A light sweater
+    booking:
+    - text: Buy timed tickets online.
+      url: https://www.high.org/tickets
+    - text: On weekends, prepay parking when you buy tickets.
+      url: https://high.org/directions-and-parking
+    flags:
+    - Some special exhibitions need a separate ticket.
+    sources:
+    - name: 'High Museum: tickets'
+      url: https://www.high.org/tickets
+    - name: 'High Museum: hours, directions and parking'
+      url: https://high.org/directions-and-parking
 - card: 18
   token: b88wey7w
   title: Serenbe Afternoon Stroll & Farm-to-Table Lunch
@@ -470,16 +1024,45 @@ trips:
   - spring
   - fall
   setting: Village & Dining
-  front_clue: Spend an unhurried afternoon wandering a storybook woodland hamlet before sitting down to
-    a fresh, seasonal harvest meal.
+  front_clue: Spend an unhurried afternoon wandering a storybook woodland hamlet before sitting down to a fresh,
+    seasonal harvest meal.
   clue_word: Storybook
-  why_it_fits: Experience a thoughtfully planned wellness community and enjoy a seasonal meal featuring
-    local ingredients.
-  practical_details: Mobility 2—some uneven or landscaped paths around the hamlet, paired with sit-down
-    dining.
+  why_it_fits: Experience a thoughtfully planned wellness community and enjoy a seasonal meal featuring local ingredients.
+  practical_details: Mobility 2—some uneven or landscaped paths around the hamlet, paired with sit-down dining.
   geo:
     lat: 33.52541
     lon: -84.73718
+  web:
+    checked: '2026-12-18'
+    intro: A storybook hamlet in the woods south of Atlanta, with winding paths, cottage gardens, and little shops.
+      Wander until you're hungry, then sit down to a farm-to-table lunch made from what's growing nearby.
+    maps_query: The Farmhouse at Serenbe, 10950 Hutcheson Ferry Rd, Chattahoochee Hills, GA
+    budget:
+    - label: Farm-to-table lunch for two
+      low: 60
+      high: 100
+    - label: Strolling the hamlet
+      low: 0
+      high: 0
+      note: free
+    best_time:
+    - Spring and fall are gorgeous for walking.
+    - The Farmhouse serves lunch; weekends are known for fried chicken.
+    - Some paths are uneven or landscaped, so take it easy.
+    bring:
+    - Comfortable shoes
+    - A light jacket
+    booking:
+    - text: Reserve lunch at The Farmhouse.
+      url: https://www.exploretock.com/the-farmhouse-at-serenbe/
+    - text: Or call 770-463-2610.
+    flags:
+    - Lunch days and hours differ across listings; confirm when you reserve.
+    sources:
+    - name: The Farmhouse at Serenbe (Tock)
+      url: https://www.exploretock.com/the-farmhouse-at-serenbe/
+    - name: 'Serenbe: The Farmhouse'
+      url: https://www.serenbe.com/businesses/the-farmhouse
 - card: 19
   token: mbcy9yyg
   title: Georgia Aquarium
@@ -498,15 +1081,48 @@ trips:
   - fall
   - winter
   setting: Indoor Immersion
-  front_clue: Stand face-to-face with gentle ocean giants behind a massive underwater viewing window without
-    getting a drop of water on you.
+  front_clue: Stand face-to-face with gentle ocean giants behind a massive underwater viewing window without getting
+    a drop of water on you.
   clue_word: Fintastic
-  why_it_fits: Watch whale sharks, manta rays, sea otters, and underwater tunnels in a cool, immersive
-    indoor setting.
+  why_it_fits: Watch whale sharks, manta rays, sea otters, and underwater tunnels in a cool, immersive indoor setting.
   practical_details: Step-free indoor pathways, viewing benches at major galleries, and all-weather comfort.
   geo:
     lat: 33.76327
     lon: -84.39512
+  web:
+    checked: '2026-12-18'
+    intro: Stand in front of a window the size of a movie screen while whale sharks glide past, then walk through
+      a tunnel with fish swimming overhead. It's cool, calm, and dazzling, and you won't get a drop on you.
+    maps_query: Georgia Aquarium, 225 Baker St NW, Atlanta, GA
+    budget:
+    - label: Admission for two
+      low: 110
+      high: 140
+      note: fixed-date from $54.99 each
+    - label: Parking
+      low: 20
+      high: 30
+    - label: Lunch
+      low: 30
+      high: 50
+    best_time:
+    - Open 365 days; hours vary by day, and last entry is 30 minutes before closing.
+    - Weekday mornings are calmest.
+    - Fixed-date tickets are cheapest; prices vary by day and time.
+    bring:
+    - A light sweater
+    booking:
+    - text: Pick a date and buy fixed-date tickets online.
+      url: https://www.georgiaaquarium.org/tickets
+    - text: Prepay parking at 357 Luckie St if it's available for your date.
+    flags:
+    - No senior discount is listed.
+    - Allow extra drive time for Atlanta traffic.
+    sources:
+    - name: 'Georgia Aquarium: tickets'
+      url: https://www.georgiaaquarium.org/tickets
+    - name: 'Georgia Aquarium: visitor information'
+      url: https://www.georgiaaquarium.org/visitor-information/
 - card: 20
   token: 5yyfa4nq
   title: Fox Theatre Broadway Show & Marquee Club
@@ -525,15 +1141,55 @@ trips:
   - fall
   - winter
   setting: Glamorous Night Out
-  front_clue: Gaze up at a simulated starlit Arabian sky inside a legendary palace theater for a bucket-list
-    Broadway evening.
+  front_clue: Gaze up at a simulated starlit Arabian sky inside a legendary palace theater for a bucket-list Broadway
+    evening.
   clue_word: Starlit
-  why_it_fits: Make a special night out of a major touring show inside one of the South’s most ornate
-    historic venues, complete with elevated lounge perks.
+  why_it_fits: Make a special night out of a major touring show inside one of the South’s most ornate historic venues,
+    complete with elevated lounge perks.
   practical_details: Reserved theater seating and lounge access; plan ahead for Midtown traffic and parking.
   geo:
     lat: 33.77264
     lon: -84.38556
+  web:
+    checked: '2026-12-18'
+    intro: Look up at a twinkling 'starlit' sky inside Atlanta's legendary 1929 movie palace, then settle in for
+      a touring Broadway show. Make a night of it with dinner and the Fox's members' lounge.
+    maps_query: Fox Theatre, 660 Peachtree St NE, Atlanta, GA
+    budget:
+    - label: Two show tickets
+      low: 160
+      high: 360
+      note: estimate; depends on show and seats
+    - label: Dinner in Midtown
+      low: 60
+      high: 100
+    - label: Parking
+      low: 20
+      high: 40
+    best_time:
+    - 2027 Broadway shows include Boop! (Jan 12-17), Water for Elephants (Feb 2-7), Wicked (Mar 3-28), The Bodyguard
+      (May 14-16) and Beetlejuice (Jun 11-13).
+    - Allow plenty of time for Midtown traffic and parking.
+    bring:
+    - Something a little dressy (optional)
+    - Your mobile tickets
+    booking:
+    - text: Pick a show on the Fox calendar and buy tickets.
+      url: https://www.foxtheatre.org/
+    - text: For Marquee Club lounge access at a Broadway show, ask about the 4-Show Marquee Membership (two passes,
+        four shows).
+      url: https://www.foxtheatre.org/premium-experiences-at-the-fox
+    - text: For a concert, Club Level seats include the lounge.
+    flags:
+    - For Broadway shows, the Marquee Club is sold only with Premium Memberships, not per show.
+    - Ticket prices are an estimate; Wicked runs higher.
+    sources:
+    - name: 'Fox Theatre: premium experiences'
+      url: https://www.foxtheatre.org/premium-experiences-at-the-fox
+    - name: 'Fox Theatre: memberships'
+      url: https://www.foxtheatre.org/premium-experiences/membership-packages
+    - name: 'BroadwayWorld: 2026-27 Atlanta season'
+      url: https://www.broadwayworld.com/atlanta/article/HAMILTON-DEATH-BECOMES-HER-and-More-Set-For-Broadway-In-Atlanta-Season-20260121
 - card: 21
   token: vwdhz6tk
   title: Lane Southern Orchards Peach Tour & Café
@@ -549,15 +1205,49 @@ trips:
   seasons:
   - summer
   setting: Orchard & Café
-  front_clue: Head into Georgia’s agricultural heartland to see how our state’s most famous fruit gets
-    from tree to table—and grab a sweet treat.
+  front_clue: Head into Georgia’s agricultural heartland to see how our state’s most famous fruit gets from tree
+    to table—and grab a sweet treat.
   clue_word: Fuzzy
-  why_it_fits: Learn about Georgia peach farming and enjoy a casual meal or treat in the café during a
-    classic Middle Georgia drive.
+  why_it_fits: Learn about Georgia peach farming and enjoy a casual meal or treat in the café during a classic Middle
+    Georgia drive.
   practical_details: Easy-to-navigate grounds and sit-down café seating.
   geo:
     lat: 32.55857
     lon: -83.82832
+  web:
+    checked: '2026-12-18'
+    intro: Head into peach country to see how Georgia's famous fruit goes from tree to table, then treat yourself
+      to peach ice cream (or cobbler, or both) at the café. Pure summer in a day.
+    maps_query: Lane Southern Orchards, 50 Lane Rd, Fort Valley, GA
+    budget:
+    - label: Café lunch for two
+      low: 20
+      high: 35
+    - label: Peach ice cream and treats
+      low: 10
+      high: 20
+    - label: Peaches to take home
+      low: 10
+      high: 25
+    best_time:
+    - Peach season runs roughly mid-May to mid-August; guided tours are offered in June and July.
+    - The store and café are open year-round, about 9-5 or later.
+    - Go on a weekday morning before the heat.
+    bring:
+    - Sunscreen and a hat
+    - A cooler for peaches
+    booking:
+    - text: Check the summer schedule and tour times.
+      url: https://lanesouthernorchards.com/pages/summer-events
+    - text: 'Call ahead to confirm tours: 800-277-3224.'
+    flags:
+    - 'This is a summer trip: tours are seasonal.'
+    - Listings disagree on hours.
+    sources:
+    - name: 'Lane Southern Orchards: summer events'
+      url: https://lanesouthernorchards.com/pages/summer-events
+    - name: 'Lane Southern Orchards: about'
+      url: https://lanesouthernorchards.com/pages/about-us
 - card: 22
   token: 8bpfkj2h
   title: Alabama Shakespeare Festival Grounds & Blount Cultural Park
@@ -574,15 +1264,49 @@ trips:
   - spring
   - fall
   setting: Cultural Park
-  front_clue: Cross the state line for a peaceful stroll past swan-dotted ponds, manicured lawns, and
-    Tudor-style theater grounds.
+  front_clue: Cross the state line for a peaceful stroll past swan-dotted ponds, manicured lawns, and Tudor-style
+    theater grounds.
   clue_word: Swanky
-  why_it_fits: Take in park scenery, ponds, and cultural grounds in Montgomery with a relaxed, unhurried
-    pace.
+  why_it_fits: Take in park scenery, ponds, and cultural grounds in Montgomery with a relaxed, unhurried pace.
   practical_details: Level park areas and walking paths with plenty of open space.
   geo:
     lat: 32.34986
     lon: -86.21297
+  web:
+    checked: '2026-12-18'
+    intro: Cross into Alabama for a peaceful afternoon in a 250-acre park with ponds, swans and wide lawns, home
+      to the Shakespeare Festival's theater. Pop into the free art museum next door, too.
+    maps_query: Blount Cultural Park, 1 Festival Dr, Montgomery, AL
+    budget:
+    - label: Park and art museum
+      low: 0
+      high: 0
+      note: both free
+    - label: Lunch in Montgomery
+      low: 25
+      high: 45
+    - label: A Shakespeare Festival play (optional)
+      low: 0
+      high: 120
+    best_time:
+    - Spring and fall are best for the grounds.
+    - 'Montgomery Museum of Fine Arts: Tue-Sun 10-5, closed Mondays and major holidays.'
+    - Montgomery is on Central Time, an hour behind home.
+    bring:
+    - Comfortable shoes
+    - A camera for the swans
+    booking:
+    - text: Nothing to book for the park. Check museum hours.
+      url: https://mmfa.org/visit/plan-your-visit/
+    - text: 'Optional: see what''s playing at the Alabama Shakespeare Festival.'
+      url: https://asf.net/
+    flags:
+    - No posted hours were found for the park grounds; plan a daytime visit.
+    sources:
+    - name: 'Montgomery Museum of Fine Arts: plan your visit'
+      url: https://mmfa.org/visit/plan-your-visit/
+    - name: Alabama Shakespeare Festival
+      url: https://asf.net/
 - card: 23
   token: 482nj7tn
   title: Birmingham Botanical Gardens
@@ -599,15 +1323,44 @@ trips:
   - spring
   - fall
   setting: Botanical Gardens
-  front_clue: Take a road trip west to wander a tranquil Japanese garden and glass conservatory where
-    admission won't cost a dime.
+  front_clue: Take a road trip west to wander a tranquil Japanese garden and glass conservatory where admission
+    won't cost a dime.
   clue_word: Zen
-  why_it_fits: Wander themed gardens, Japanese garden features, and conservatories on a scenic trip west
-    into Alabama.
+  why_it_fits: Wander themed gardens, Japanese garden features, and conservatories on a scenic trip west into Alabama.
   practical_details: Paved paths and gentle garden routes with benches and restrooms on-site.
   geo:
     lat: 33.49007
     lon: -86.77591
+  web:
+    checked: '2026-12-18'
+    intro: 'A road trip west to 67 acres of gardens: a serene Japanese garden with a traditional tea house, a glass
+      conservatory, roses, and shady paths, all free. Bring a picnic and make a day of it.'
+    maps_query: Birmingham Botanical Gardens, 2612 Lane Park Rd, Birmingham, AL
+    budget:
+    - label: Admission and parking
+      low: 0
+      high: 0
+      note: free
+    - label: Lunch or a picnic
+      low: 20
+      high: 45
+    best_time:
+    - Open every day of the year.
+    - 'Hours: 7 am-7 pm (early March to November 1); 7 am-5 pm the rest of the year.'
+    - Spring is peak bloom; Birmingham is on Central Time.
+    bring:
+    - Comfortable shoes
+    - A picnic
+    - A hat and water
+    booking:
+    - text: Nothing to book. Check the visitor page before you go.
+      url: https://bbgardens.org/visit/
+    flags: []
+    sources:
+    - name: 'Birmingham Botanical Gardens: visit'
+      url: https://bbgardens.org/visit/
+    - name: 'Alabama Tourism: Birmingham Botanical Gardens'
+      url: https://www.alabama.travel/places-to-go/birmingham-botanical-gardens
 - card: 24
   token: xtqr6a5v
   title: Booth Western Art Museum
@@ -626,15 +1379,44 @@ trips:
   - fall
   - winter
   setting: Indoor Museum
-  front_clue: Saddle up for a trip north to explore sweeping frontier landscapes, cowboy sculptures, and
-    presidential artifacts indoors.
+  front_clue: Saddle up for a trip north to explore sweeping frontier landscapes, cowboy sculptures, and presidential
+    artifacts indoors.
   clue_word: Yeehaw
-  why_it_fits: Explore expansive Western art, presidential letters, and galleries in Cartersville without
-    needing a strenuous outdoor trek.
+  why_it_fits: Explore expansive Western art, presidential letters, and galleries in Cartersville without needing
+    a strenuous outdoor trek.
   practical_details: Indoor galleries with elevators and seating along the route.
   geo:
     lat: 34.16837
     lon: -84.7963
+  web:
+    checked: '2026-12-18'
+    intro: Saddle up for sweeping frontier paintings, cowboy sculpture, and a gallery of letters from every U.S.
+      president, all under one roof. It's a big, beautiful museum and easy to explore at your own pace.
+    maps_query: Booth Western Art Museum, 501 Museum Dr, Cartersville, GA
+    budget:
+    - label: Admission for two
+      low: 28
+      high: 32
+      note: $16 adult, $14 senior
+    - label: Lunch in Cartersville
+      low: 25
+      high: 40
+    best_time:
+    - Tue-Sat 10-5, Sun 1-5, closed Mondays.
+    - Second Thursdays stay open until 8 pm with free family evenings.
+    - Pair it with Tellus Science Museum, 10 minutes away.
+    bring:
+    - Comfortable shoes
+    booking:
+    - text: Nothing to book. Check the calendar for closures.
+      url: https://boothmuseum.org/plan-your-visit/
+    flags:
+    - Admission prices come from Explore Georgia and may be dated.
+    sources:
+    - name: 'Booth Western Art Museum: plan your visit'
+      url: https://boothmuseum.org/plan-your-visit/
+    - name: 'Explore Georgia: Booth Western Art Museum'
+      url: https://exploregeorgia.org/cartersville/arts-culture/museums/booth-western-art-museum
 - card: 25
   token: cden2azt
   title: Tellus Science Museum & Planetarium
@@ -653,15 +1435,49 @@ trips:
   - fall
   - winter
   setting: Museum & Planetarium
-  front_clue: Spark your curiosity with glittering gemstones, towering dinosaur skeletons, and a reclining
-    journey through the night sky.
+  front_clue: Spark your curiosity with glittering gemstones, towering dinosaur skeletons, and a reclining journey
+    through the night sky.
   clue_word: Eureka
-  why_it_fits: Check out fossils, minerals, space exhibits, and a planetarium show for a fun, curiosity-driven
-    day trip.
+  why_it_fits: Check out fossils, minerals, space exhibits, and a planetarium show for a fun, curiosity-driven day
+    trip.
   practical_details: Smooth indoor exhibit halls and seated planetarium viewing.
   geo:
     lat: 34.24223
     lon: -84.77096
+  web:
+    checked: '2026-12-18'
+    intro: Glittering gemstones, towering dinosaur skeletons, and a reclining seat under the stars in the planetarium.
+      Tellus is wonder for grown-ups, and you'll leave knowing something new.
+    maps_query: Tellus Science Museum, 100 Tellus Dr, Cartersville, GA
+    budget:
+    - label: Admission for two
+      low: 36
+      high: 40
+      note: $20 adult, $18 senior 65+
+    - label: Planetarium show for two
+      low: 10
+      high: 10
+      note: $5 each
+    - label: Lunch
+      low: 25
+      high: 40
+    best_time:
+    - 'School year: weekdays 12-5, weekends 10-5. Summer: daily 10-5.'
+    - Pair it with the Booth Western Art Museum nearby.
+    bring:
+    - Comfortable shoes
+    booking:
+    - text: Buy admission online.
+      url: https://tellusmuseum.ticketapp.org/portal/pages/visit
+    - text: 'Planetarium tickets: online on select weekends, otherwise at the front desk.'
+      url: https://tellusmuseum.org/visit/visitor-information/
+    flags:
+    - Hours vary by season; check before you go.
+    sources:
+    - name: 'Tellus: visitor information'
+      url: https://tellusmuseum.org/visit/visitor-information/
+    - name: 'Tellus: tickets'
+      url: https://tellusmuseum.ticketapp.org/portal/pages/visit
 - card: 26
   token: ttc46k93
   title: Amicalola Falls State Park (Top-of-Falls Accessible Overlook)
@@ -678,16 +1494,49 @@ trips:
   - fall
   - spring
   setting: Mountain Overlook
-  front_clue: Drive straight to the top of Georgia’s tallest cascading waterfall for sweeping Blue Ridge
-    views—zero stairs required.
+  front_clue: Drive straight to the top of Georgia’s tallest cascading waterfall for sweeping Blue Ridge views—zero
+    stairs required.
   clue_word: Cascade
-  why_it_fits: Get mountain views and waterfall scenery near the top of the falls without tackling the
-    steep main stair climb.
-  practical_details: Designed for accessible viewing near the upper overlook area—skip the strenuous lower
-    stair trail.
+  why_it_fits: Get mountain views and waterfall scenery near the top of the falls without tackling the steep main
+    stair climb.
+  practical_details: Designed for accessible viewing near the upper overlook area—skip the strenuous lower stair
+    trail.
   geo:
     lat: 34.56535
     lon: -84.24272
+  web:
+    checked: '2026-12-18'
+    intro: Drive right up to the top of Georgia's tallest cascading waterfall and step onto the bridge over the
+      falls, with no long staircase. Mountain views in every direction, especially when the leaves turn.
+    maps_query: Amicalola Falls State Park, Dawsonville, GA
+    budget:
+    - label: Georgia State Parks ParkPass
+      low: 10
+      high: 10
+      note: per car, per day
+    - label: Lunch at the lodge or in Dawsonville
+      low: 30
+      high: 50
+    best_time:
+    - Late October to early November for fall color; spring for the strongest flow.
+    - The park is open year-round during daylight; visitor center about 8-5 (8-6 on weekends).
+    - Weekday visits mean easier parking up top.
+    bring:
+    - A jacket (it's cooler up there)
+    - Good shoes with grip
+    booking:
+    - text: Buy a $10 ParkPass at the park or online.
+      url: https://gastateparks.org/ParkPass
+    - text: Drive to the upper parking lot at the top of the falls; it's a short walk to the bridge.
+    - text: 'Questions: 706-265-4703.'
+    flags:
+    - Accessible parking up top is limited.
+    - The paved West Ridge accessible trail has one steep stretch.
+    sources:
+    - name: 'Georgia State Parks: ParkPass'
+      url: https://gastateparks.org/ParkPass
+    - name: 'Explore Georgia: Amicalola Falls'
+      url: https://exploregeorgia.org/dawsonville/outdoors-nature/state-parks/amicalola-falls-state-park-lodge
 - card: 27
   token: 7rafjuq3
   title: Mercier Orchards Tractor Tour & Fried Pies
@@ -703,15 +1552,50 @@ trips:
   seasons:
   - fall
   setting: Mountain Orchard
-  front_clue: Hop on a scenic tractor ride through crisp mountain apple rows, then warm up with fresh-baked
-    fried pies.
+  front_clue: Hop on a scenic tractor ride through crisp mountain apple rows, then warm up with fresh-baked fried
+    pies.
   clue_word: Crisp
-  why_it_fits: Ride a tractor through the orchard in the North Georgia mountains and pick up warm fried
-    pies and treats at the market.
+  why_it_fits: Ride a tractor through the orchard in the North Georgia mountains and pick up warm fried pies and
+    treats at the market.
   practical_details: Seated tractor ride and indoor market/bakery browsing with short walking stretches.
   geo:
     lat: 34.88635
     lon: -84.34087
+  web:
+    checked: '2026-12-18'
+    intro: Ride a tractor wagon through mountain apple orchards with the Blue Ridge all around, then head to the
+      market for famous fried pies, cider donuts, and a jug of fresh cider. Crisp, cozy, and delicious.
+    maps_query: Mercier Orchards, 8660 Blue Ridge Dr, Blue Ridge, GA
+    budget:
+    - label: Tractor tour for two
+      low: 16
+      high: 16
+      note: about $8 each
+    - label: Fried pies and treats
+      low: 15
+      high: 30
+    - label: Lunch in Blue Ridge
+      low: 30
+      high: 50
+    best_time:
+    - Apple season runs about August to October; fall color peaks in late October.
+    - Tractor tours run year-round, about 10-4, mostly Friday to Sunday.
+    - Weekday visits are calmer, but check the tour schedule.
+    bring:
+    - A warm layer
+    - A cooler for take-home treats
+    booking:
+    - text: Check this week's tractor tour dates.
+      url: https://mercier-orchards.com/things-to-do/tractor-tours/
+    - text: 'Call to confirm: 706-632-3411.'
+    flags:
+    - Mercier announces tour and U-pick dates weekly.
+    - A 2026 spring frost hurt some North Georgia harvests.
+    sources:
+    - name: 'Mercier Orchards: tractor tours'
+      url: https://mercier-orchards.com/things-to-do/tractor-tours/
+    - name: 'Mercier Orchards: things to do'
+      url: https://mercier-orchards.com/things-to-do/
 - card: 28
   token: b788te9m
   title: Wolf Mountain Vineyards Tasting & Terrace Views
@@ -728,16 +1612,47 @@ trips:
   - fall
   - spring
   setting: Mountain Vineyard
-  front_clue: Raise a glass on a sunlit terrace overlooking rolling North Georgia foothills and rows of
-    mountain vines.
+  front_clue: Raise a glass on a sunlit terrace overlooking rolling North Georgia foothills and rows of mountain
+    vines.
   clue_word: Uncorked
-  why_it_fits: Sip local wines with mountain views in Dahlonega for a laid-back afternoon away from the
-    usual routine.
-  practical_details: Seated tasting areas and scenic overlooks; some vineyards have gravel or hillside
-    steps between buildings.
+  why_it_fits: Sip local wines with mountain views in Dahlonega for a laid-back afternoon away from the usual routine.
+  practical_details: Seated tasting areas and scenic overlooks; some vineyards have gravel or hillside steps between
+    buildings.
   geo:
     lat: 34.59422
     lon: -83.97993
+  web:
+    checked: '2026-12-18'
+    intro: Sip mountain-grown wines on a sunny terrace that looks out over the North Georgia foothills. Linger over
+      a tasting flight, add lunch at the café, and let the afternoon stretch out.
+    maps_query: Wolf Mountain Vineyards, 180 Wolf Mountain Trail, Dahlonega, GA
+    budget:
+    - label: Tasting flights for two
+      low: 60
+      high: 70
+      note: about $30-35 each
+    - label: Café lunch
+      low: 50
+      high: 80
+    best_time:
+    - Thursday-Sunday, 11-5 (last tasting at 4), March-December; shorter hours in winter.
+    - Fall harvest and spring are the prettiest.
+    - Closed Monday-Wednesday.
+    bring:
+    - Photo ID
+    - A designated driver plan
+    - Flat shoes (there's gravel and a few hillside steps)
+    booking:
+    - text: Check hours and reserve; the winery says reservations are required.
+      url: https://www.wolfmountainvineyards.com/
+    - text: Reserve lunch or Sunday brunch through OpenTable, or call 706-867-9862.
+    flags:
+    - Tasting prices and hours differ across listings; call to confirm.
+    sources:
+    - name: Wolf Mountain Vineyards
+      url: https://www.wolfmountainvineyards.com/
+    - name: 'Explore Georgia: Wolf Mountain'
+      url: https://www.exploregeorgia.org/dahlonega/food-drink/wineries-breweries-distilleries/wolf-mountain-vineyards-winery
 - card: 29
   token: 57c8nc89
   title: Blue Ridge Scenic Railway (Climate-Controlled Coach)
@@ -754,15 +1669,46 @@ trips:
   - fall
   - spring
   setting: Scenic Railcar
-  front_clue: Lean back in a climate-controlled railcar as the track winds alongside a rushing mountain
-    river.
+  front_clue: Lean back in a climate-controlled railcar as the track winds alongside a rushing mountain river.
   clue_word: Choo-choo
-  why_it_fits: Relax in a closed, climate-controlled coach as the train rolls through mountain scenery
-    along the Toccoa River.
+  why_it_fits: Relax in a closed, climate-controlled coach as the train rolls through mountain scenery along the
+    Toccoa River.
   practical_details: Seated train travel with climate control and minimal walking once boarded.
   geo:
     lat: 34.86556
     lon: -84.32473
+  web:
+    checked: '2026-12-18'
+    intro: Settle into a cozy, climate-controlled railcar and let the train wind along the rushing Toccoa River
+      through the mountains. Nothing to do but watch the scenery roll by.
+    maps_query: Blue Ridge Scenic Railway, 241 Depot St, Blue Ridge, GA
+    budget:
+    - label: Closed-coach tickets for two
+      low: 86
+      high: 122
+      note: about $43-61 each, by season
+    - label: Lunch in Blue Ridge
+      low: 30
+      high: 50
+    best_time:
+    - Fall color (late October) is the showstopper; spring is lovely too.
+    - Departures are usually 10 am, 11 am or 3 pm; arrive 45 minutes early.
+    - The Premier Car (18+, reclining seats and snacks) runs only on 4-hour rides.
+    bring:
+    - Printed tickets (pick up at the prepaid window)
+    - A light layer
+    booking:
+    - text: Choose a ride and a Closed Coach (or Premier) seat online.
+      url: https://brscenic.com/tickets/
+    - text: For the wheelchair-lift car, call 877-413-8724; it can't be booked online.
+    flags:
+    - After 2026 flooding, the railway is running only 2-hour trips through the end of 2026; check the 2027 schedule.
+    - Boarding takes about 5 steps; the lift-equipped car is open-air.
+    sources:
+    - name: 'Blue Ridge Scenic Railway: tickets'
+      url: https://brscenic.com/tickets/
+    - name: 'Blue Ridge Scenic Railway: FAQ'
+      url: https://brscenic.com/faqs/
 - card: 30
   token: e6jtnr2f
   title: Chateau Elan Winery Tasting & Couples Spa Afternoon
@@ -781,11 +1727,46 @@ trips:
   - fall
   - winter
   setting: Luxury Resort
-  front_clue: Pretend you've flown to the French countryside for an afternoon of estate wine tastings
-    and couples spa relaxation.
+  front_clue: Pretend you've flown to the French countryside for an afternoon of estate wine tastings and couples
+    spa relaxation.
   clue_word: Ooh-la-la
   why_it_fits: Combine wine tasting with spa pampering at a resort estate for a high-end getaway experience.
   practical_details: Resort-style amenities, seated tastings, and spa lounge relaxation.
   geo:
     lat: 34.10015
     lon: -83.81685
+  web:
+    checked: '2026-12-18'
+    intro: 'Pretend you''ve slipped off to the French countryside: a château-style winery, a tasting of estate wines,
+      and an afternoon of side-by-side spa pampering. The fanciest card in the box, on purpose.'
+    maps_query: Chateau Elan Winery & Resort, 100 Rue Charlemagne Dr, Braselton, GA
+    budget:
+    - label: Wine tastings for two
+      low: 50
+      high: 100
+      note: estimate; premium tastings run higher
+    - label: Couples massage
+      low: 300
+      high: 420
+      note: estimate, including tip
+    - label: Lunch at the resort
+      low: 50
+      high: 90
+    best_time:
+    - Any time of year; the spa and tasting room are indoors.
+    - Weekdays are calmer and easier to book.
+    bring:
+    - Comfortable clothes for the spa
+    - Photo ID for the tasting
+    booking:
+    - text: Book a tasting.
+      url: https://chateauelan.com/experiences/
+    - text: 'Call the spa to book side-by-side treatments: 678-425-0900.'
+    - text: Ask about spa-and-lunch packages.
+    flags:
+    - Tasting and spa prices weren't listed online at check time; the budget is an estimate.
+    sources:
+    - name: 'Chateau Elan: winery events'
+      url: https://chateauelan.com/experiences/
+    - name: Chateau Elan
+      url: https://chateauelan.com/

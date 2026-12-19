@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block bodyclass %}home{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="sprinkle" aria-hidden="true">{{ icon("star", "s1")|safe }}{{ icon("winter", "s2")|safe }}{{ icon("star", "s3")|safe }}</div>
+  <h1>Merry Christmas, Wendy!</h1>
+  <p class="lead">Inside your box are thirty little adventures, each one a day trip from home, waiting under a silver scratch-off.</p>
+</section>
+
+<section class="card-block how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><span class="num">1</span><div><strong>Pick a card.</strong> Read the one-word clue and the little icons: how far, which seasons, how pricey, and how much walking.</div></li>
+    <li><span class="num">2</span><div><strong>Scratch it.</strong> Underneath you'll find where you're headed, plus a code.</div></li>
+    <li><span class="num">3</span><div><strong>Scan the code</strong> with your phone's camera. It opens a page with everything you need: costs, hours, what to bring, how to book, and directions.</div></li>
+  </ol>
+</section>
+
+<section class="card-block legend">
+  <h2>Reading the icons</h2>
+  <ul class="legend-list">
+    <li>{{ icon("clock")|safe }}<span>One clock for each hour of driving</span></li>
+    <li><span class="row">{{ icon("spring", "i-spring")|safe }}{{ icon("summer", "i-summer")|safe }}{{ icon("fall", "i-fall")|safe }}{{ icon("winter", "i-winter")|safe }}</span><span>Best seasons to go</span></li>
+    <li>{{ icon("coin")|safe }}<span>Cost, from one coin to four</span></li>
+    <li>{{ icon("shoe")|safe }}<span>One shoe = easy pace; two = a little more walking</span></li>
+  </ul>
+</section>
+
+<p class="signoff">No rush, no order. Scratch one whenever you're ready for a day out.<br>Love, always.</p>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block bodyclass %}all{% endblock %}
+{% block main %}
+<section class="trip-hero">
+  <h1>All adventures</h1>
+  <p class="where">Every card in the box. (Spoilers, obviously.)</p>
+</section>
+<ol class="all-list">
+  {% for t in trips %}
+  <li>
+    <a href="{{ link(t) }}">
+      <span class="no">{{ "%02d"|format(t.card) }}</span>
+      <span class="t"><strong>{{ t.title }}</strong><small>{{ t.location }} &middot; {{ t.drive_time|replace("~", "about ")|replace(" away", "") }} &middot; {{ "$" * t.expense }}</small></span>
+    </a>
+  </li>
+  {% endfor %}
+</ol>
+{% endblock %}

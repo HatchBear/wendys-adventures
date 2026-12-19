@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block bodyclass %}trip{% endblock %}
+{% block main %}
+<section class="trip-hero">
+  <p class="kicker">Adventure {{ "%02d"|format(t.card) }} &middot; your clue was <strong>{{ t.clue_word }}</strong></p>
+  <h1>{{ t.title }}</h1>
+  <p class="where">{{ t.location }}</p>
+
+  <ul class="facts">
+    <li><span class="icons">{% for _ in range(t.clocks) %}{{ icon("clock")|safe }}{% endfor %}</span><span>{{ drive }} drive</span></li>
+    <li><span class="icons">{% for s in t.seasons %}{{ icon(s, "i-" ~ s)|safe }}{% endfor %}</span><span>{% for s in t.seasons %}{{ season_names[s] }}{% if not loop.last %}, {% endif %}{% endfor %}</span></li>
+    <li><span class="icons">{% for i in range(4) %}{{ icon("coin", "coin" if i < t.expense else "coin faint")|safe }}{% endfor %}</span><span>{{ "$" * t.expense }} of $$$$</span></li>
+    <li><span class="icons">{% for _ in range(t.mobility) %}{{ icon("shoe")|safe }}{% endfor %}</span><span>{{ pace[0] }}</span></li>
+  </ul>
+
+  <div class="actions">
+    <a class="btn primary" href="{{ maps }}" target="_blank" rel="noopener">Directions</a>
+    {% if book_url %}<a class="btn" href="{{ book_url }}" target="_blank" rel="noopener">Official site</a>{% endif %}
+  </div>
+</section>
+
+<section class="card-block">
+  <h2>The adventure</h2>
+  <p>{{ w.intro }}</p>
+</section>
+
+<section class="card-block">
+  <h2>Why it's a good fit</h2>
+  <p>{{ t.why_it_fits }}</p>
+  <h3>{{ icon("shoe", "h-icon")|safe }} Walking &amp; access</h3>
+  <p><strong>{{ pace[0] }}.</strong> {{ pace[1] }}</p>
+  <p>{{ t.practical_details }}</p>
+</section>
+
+{% if w.flags %}
+<section class="card-block heads-up">
+  <h2>Heads up</h2>
+  <ul>{% for f in w.flags %}<li>{{ f }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+<section class="card-block">
+  <h2>Budget for two</h2>
+  <table class="budget">
+    {% for b in w.budget %}
+    <tr><th scope="row">{{ b.label }}{% if b.note %}<small>{{ b.note }}</small>{% endif %}</th><td>{{ money_range(b.low, b.high) }}</td></tr>
+    {% endfor %}
+    <tr class="total"><th scope="row">Estimated total</th><td>{{ total }}</td></tr>
+  </table>
+  <p class="fine">Estimates for two people, not counting gas. Prices change, so check before you go.</p>
+</section>
+
+<section class="card-block">
+  <h2>Best time to go</h2>
+  <ul class="ticks">{% for b in w.best_time %}<li>{{ b }}</li>{% endfor %}</ul>
+</section>
+
+<section class="card-block">
+  <h2>What to bring</h2>
+  <ul class="checks">{% for b in w.bring %}<li>{{ b }}</li>{% endfor %}</ul>
+</section>
+
+<section class="card-block">
+  <h2>How to book</h2>
+  <ol class="book">
+    {% for s in w.booking %}
+    <li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.text }}</a>{% else %}{{ s.text }}{% endif %}</li>
+    {% endfor %}
+  </ol>
+  <a class="btn primary wide" href="{{ maps }}" target="_blank" rel="noopener">Open directions in Google Maps</a>
+</section>
+
+<section class="sources">
+  <p class="checked">Details last checked: <strong>{{ checked }}</strong></p>
+  <details>
+    <summary>Sources</summary>
+    <ul>{% for s in w.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a></li>{% endfor %}</ul>
+  </details>
+</section>
+{% endblock %}

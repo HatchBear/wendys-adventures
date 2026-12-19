@@ -76,11 +76,12 @@ def draw_icon(c, name, color, x_in, y_in, size_in):
     renderPDF.draw(icon_drawing(name, color, size_in), c, x_in * INCH, y_in * INCH)
 
 
-def icon_svg_inline(name, css_class="icon"):
+def icon_svg_inline(name, css_class=""):
     """SVG markup for the website: same file, stroke follows CSS currentColor."""
     svg = _icon_svg(name).replace(BASE_STROKE, "currentColor")
     svg = re.sub(r'\s(width|height)="24"', "", svg, count=2)
-    return svg.replace("<svg ", f'<svg class="{css_class}" aria-hidden="true" ', 1)
+    cls = f"icon {css_class}".strip()
+    return svg.replace("<svg ", f'<svg class="{cls}" aria-hidden="true" focusable="false" ', 1)
 
 
 # ---------- QR ----------
