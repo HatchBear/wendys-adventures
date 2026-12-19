@@ -42,7 +42,15 @@ def page_url(base, path):
     return urljoin(base, rel)
 
 
-def check_external(url):
+def check_external(url, tries=2):
+    for attempt in range(tries):
+        result = _fetch(url)
+        if isinstance(result[1], int) and (result[1] < 400 or result[1] in BOT_BLOCK or result[1] == 404):
+            return result
+    return result  # still failing after a retry: a real problem, not a slow server
+
+
+def _fetch(url):
     try:
         r = requests.get(url, headers=UA, timeout=25, allow_redirects=True, stream=True)
         code = r.status_code
