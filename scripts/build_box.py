@@ -470,7 +470,7 @@ def instructions(c, cfg, fonts, d, pages):
     text(c, 0.8, y, "Putting the box together", fonts["black"], 22, ink)
     y -= 0.33
     text(c, 0.8, y, f"Holds the {d['n_cards']} cards (5.5 x 4.25 in, about {math.ceil(d['stack'] * 100) / 100:.2f}\" stacked) with "
-                    f"{2 * cfg['box']['finger_room']:g}\" of wiggle room each way, so untrimmed cards slide in easily.",
+                    f"{cfg['box']['finger_room']:g}\" of room on every side for untrimmed cards.",
          fonts["semibold"], 9.5, soft)
     pb, pl = pages["base"], pages["lid"]
     split = pb + pl > 2

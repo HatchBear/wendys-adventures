@@ -59,11 +59,11 @@ icons:
 box:
   # Two-piece box (tray + telescoping lid) for the 30 single cards (card size from `card:` above),
   # printed on regular letter paper, one page per piece.
-  # Cards are cut into quarters by hand with untrimmed edges: 1/4" of total wiggle room each way.
+  # Cards are cut into quarters by hand with untrimmed edges: 1/4" of wiggle room on every side.
   # Avery 8387 doesn't publish a caliper; 216 gsm matte is typically ~0.0105".
   card_thickness: 0.0105
   scratch_layer: 0.001       # added by the scratch-off film
-  finger_room: 0.125         # gap between the cards and EACH inside wall (0.25" total wiggle room each way)
+  finger_room: 0.25          # gap between the cards and EACH inside wall (1/4" per side, 1/2" total each way)
   base_depth: 0.75           # inside depth of the base (30 cards stack to ~0.35")
   lid_depth: 0.55
   lid_clearance: 0.04        # gap between the base's outside and the lid's inside, each side
