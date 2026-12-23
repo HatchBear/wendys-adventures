@@ -58,17 +58,23 @@ icons:
 
 box:
   # Two-piece box (tray + telescoping lid) for the 30 single cards (card size from `card:` above),
-  # printed on regular letter paper, one page per piece.
-  # Cards are cut into quarters by hand with untrimmed edges: 1/4" of wiggle room on every side.
+  # printed on regular letter paper, one page per piece. Built BY HAND, so nothing is snug:
+  # generous room around the cards, a loose lid, short inner flaps and big gaps at every corner.
   # Avery 8387 doesn't publish a caliper; 216 gsm matte is typically ~0.0105".
   card_thickness: 0.0105
   scratch_layer: 0.001       # added by the scratch-off film
-  finger_room: 0.25          # gap between the cards and EACH inside wall (1/4" per side, 1/2" total each way)
-  base_depth: 0.75           # inside depth of the base (30 cards stack to ~0.35")
-  lid_depth: 0.55
-  lid_clearance: 0.04        # gap between the base's outside and the lid's inside, each side
+  finger_room: 0.375         # gap between the cards and EACH inside wall (3/8" per side, 3/4" total each way)
+  base_depth: 0.78           # inside depth of the base (30 cards stack to ~0.35"); limited by the letter page
+  lid_depth: 0.6
+  inner_flap: 0.6            # inner flaps fold down from the rim but stop short of the floor (no exact fit needed)
+  lid_inner_flap: 0.5
+  lid_clearance: 0.25        # gap between the base's outside (rim + glue tabs) and the lid's inside, each side (1/4")
   paper_thickness: 0.004     # regular 20 lb copy paper; used for fold allowances
-  thumb_notch_radius: 0.42   # finger notches cut into the two long walls of the base
+  thumb_notch_radius: 0.4    # finger notches cut into the two long walls of the base
+  flap_end_gap: 0.1          # inner flaps are this much shorter than their wall at each end
+  flap_chamfer: 0.25         # angled ends on inner flaps so neighbours never collide in the corners
+  tab_gap: 0.15              # glue tabs stop this far below the rim and taper this much at the hinge
+  art_bleed: 0.15            # colour runs this far past the cut line, so a wobbly cut still looks clean
   piece_pad: 0.5             # blank paper around a net that must be split over pages (holds joining marks)
   tile_overlap: 0.5          # how much neighbouring letter pages overlap if a piece is split
   large_format: [18, 24]     # one-sheet-per-piece print-shop version, only made if a piece needs splitting

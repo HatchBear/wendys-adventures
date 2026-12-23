@@ -41,10 +41,14 @@ def dims(cfg):
         "floor_w": inner_w + 2 * t, "floor_l": inner_l + 2 * t,  # inner flaps stand on the floor
         "h": b["base_depth"], "t": t, "notch": b["thumb_notch_radius"],
     }
-    base_out_w, base_out_l = inner_w + 4 * t, inner_l + 4 * t
+    slack = {k: b[k] for k in ("inner_flap", "flap_end_gap", "flap_chamfer", "tab_gap", "art_bleed")}
+    base.update(slack)
+    # outside of the base at its thickest point, the corners: wall + glue tab + inner flap on each side
+    base_out_w, base_out_l = inner_w + 6 * t, inner_l + 6 * t
     lid_in_w = base_out_w + 2 * b["lid_clearance"]
     lid_in_l = base_out_l + 2 * b["lid_clearance"]
-    lid = {"floor_w": lid_in_w + 2 * t, "floor_l": lid_in_l + 2 * t, "h": b["lid_depth"], "t": t, "notch": 0}
+    lid = {"floor_w": lid_in_w + 2 * t, "floor_l": lid_in_l + 2 * t, "h": b["lid_depth"], "t": t, "notch": 0,
+           **{**slack, "inner_flap": b["lid_inner_flap"]}}
     return {"stack": stack, "n_cards": n_cards, "inner_w": inner_w, "inner_l": inner_l, "base": base, "lid": lid,
             "base_out": (base_out_w, base_out_l), "lid_in": (lid_in_w, lid_in_l)}
 
@@ -54,7 +58,9 @@ class Net:
 
     def __init__(self, d, pad):
         self.fw, self.fl, self.h, self.t, self.notch = d["floor_w"], d["floor_l"], d["h"], d["t"], d["notch"]
-        self.b = self.h - self.t                      # inner flap height
+        self.b = min(d["inner_flap"], self.h - self.t)  # inner flap height (stops short of the floor)
+        self.sl, self.ch, self.tg = d["flap_end_gap"], d["flap_chamfer"], d["tab_gap"]
+        self.bleed = d["art_bleed"]
         self.W = self.fw + 2 * (self.h + self.b)
         self.L = self.fl + 2 * (self.h + self.b)
         self.pad = pad
@@ -62,7 +68,7 @@ class Net:
         self.x0 = pad + self.h + self.b
         self.y0 = pad + self.h + self.b
         self.x1, self.y1 = self.x0 + self.fw, self.y0 + self.fl
-        self.tab_d = self.h - 0.08                     # how far a glue tab reaches along the short wall
+        self.tab_d = self.h - self.tg                  # how far a glue tab reaches along the short wall
 
     def bbox(self):
         return (self.x0 - self.h - self.b, self.y0 - self.h - self.b,
@@ -70,26 +76,26 @@ class Net:
 
     def outline(self):
         """Closed cut path around the whole net, as a list of points (clockwise from top-left)."""
-        x0, y0, x1, y1, h, b, td = self.x0, self.y0, self.x1, self.y1, self.h, self.b, self.tab_d
-        ch = 0.12  # chamfer on inner-flap ends so they fold past each other
-        sl = 0.03  # inner flaps are slightly shorter than their wall
+        x0, y0, x1, y1, h, b = self.x0, self.y0, self.x1, self.y1, self.h, self.b
+        ch, sl = self.ch, self.sl   # chamfer on inner-flap ends; inner flaps shorter than their wall
         P = []
         # top short wall + inner flap
         P += [(x0 + sl, y1 + h), (x0 + sl + ch, y1 + h + b), (x1 - sl - ch, y1 + h + b), (x1 - sl, y1 + h)]
         # down to the top-right floor corner, then the right wall's top glue tab
-        P += [(x1, y1 + h), (x1, y1), (x1 + 0.1, y1 + td), (x1 + h - 0.06, y1 + td), (x1 + h, y1 + 0.04)]
+        T = self.tabs()
+        P += [(x1, y1 + h)] + T[0][:4]
         # right long wall inner flap
         P += [(x1 + h, y1 - sl), (x1 + h + b, y1 - sl - ch), (x1 + h + b, y0 + sl + ch), (x1 + h, y0 + sl)]
         # bottom-right glue tab
-        P += [(x1 + h, y0 - 0.04), (x1 + h - 0.06, y0 - td), (x1 + 0.1, y0 - td), (x1, y0), (x1, y0 - h)]
+        P += T[1][3::-1] + [(x1, y0 - h)]
         # bottom short wall + inner flap
         P += [(x1 - sl, y0 - h), (x1 - sl - ch, y0 - h - b), (x0 + sl + ch, y0 - h - b), (x0 + sl, y0 - h)]
         # bottom-left glue tab
-        P += [(x0, y0 - h), (x0, y0), (x0 - 0.1, y0 - td), (x0 - h + 0.06, y0 - td), (x0 - h, y0 - 0.04)]
+        P += [(x0, y0 - h)] + T[2][:4]
         # left long wall inner flap
         P += [(x0 - h, y0 + sl), (x0 - h - b, y0 + sl + ch), (x0 - h - b, y1 - sl - ch), (x0 - h, y1 - sl)]
         # top-left glue tab
-        P += [(x0 - h, y1 + 0.04), (x0 - h + 0.06, y1 + td), (x0 - 0.1, y1 + td), (x0, y1), (x0, y1 + h)]
+        P += T[3][3::-1] + [(x0, y1 + h)]
         return P
 
     def folds_up(self):
@@ -101,16 +107,17 @@ class Net:
 
     def folds_in(self):
         x0, y0, x1, y1, h = self.x0, self.y0, self.x1, self.y1, self.h
-        sl = 0.03
+        sl = self.sl
         return [((x0 + sl, y1 + h), (x1 - sl, y1 + h)), ((x0 + sl, y0 - h), (x1 - sl, y0 - h)),
                 ((x0 - h, y0 + sl), (x0 - h, y1 - sl)), ((x1 + h, y0 + sl), (x1 + h, y1 - sl))]
 
     def tabs(self):
-        x0, y0, x1, y1, h, td = self.x0, self.y0, self.x1, self.y1, self.h, self.tab_d
-        return [[(x1, y1), (x1 + 0.1, y1 + td), (x1 + h - 0.06, y1 + td), (x1 + h, y1 + 0.04), (x1 + h, y1)],
-                [(x1, y0), (x1 + 0.1, y0 - td), (x1 + h - 0.06, y0 - td), (x1 + h, y0 - 0.04), (x1 + h, y0)],
-                [(x0, y0), (x0 - 0.1, y0 - td), (x0 - h + 0.06, y0 - td), (x0 - h, y0 - 0.04), (x0 - h, y0)],
-                [(x0, y1), (x0 - 0.1, y1 + td), (x0 - h + 0.06, y1 + td), (x0 - h, y1 + 0.04), (x0 - h, y1)]]
+        x0, y0, x1, y1, h, td, g = self.x0, self.y0, self.x1, self.y1, self.h, self.tab_d, self.tg
+        e = g / 2   # tab stays clear of the next wall's fold
+        return [[(x1, y1), (x1 + g, y1 + td), (x1 + h - g, y1 + td), (x1 + h, y1 + e), (x1 + h, y1)],
+                [(x1, y0), (x1 + g, y0 - td), (x1 + h - g, y0 - td), (x1 + h, y0 - e), (x1 + h, y0)],
+                [(x0, y0), (x0 - g, y0 - td), (x0 - h + g, y0 - td), (x0 - h, y0 - e), (x0 - h, y0)],
+                [(x0, y1), (x0 - g, y1 + td), (x0 - h + g, y1 + td), (x0 - h, y1 + e), (x0 - h, y1)]]
 
     def notches(self):
         if not self.notch:
@@ -208,7 +215,7 @@ def decorate(c, net, cfg, fonts, piece):
     col = cfg["colors"]
     pal = col["pastels"]["mint" if piece == "base" else "blush"]
     bx0, by0, bx1, by1 = net.bbox()
-    bleed = 0.06
+    bleed = net.bleed
     # clip all artwork to the net outline grown a little (bleed), so cutting slightly outside the line is safe
     c.saveState()
     p = c.beginPath()
@@ -299,7 +306,7 @@ def draw_net(c, net, cfg, fonts, piece):
     for a, b in net.folds_in():
         line(c, a, b, FOLD_IN, 0.9, (6, 2, 1, 2), gaps)
     # cut lines on top
-    poly(c, net.outline(), stroke=CUT, lw=1.0)
+    poly(c, net.outline(), stroke=CUT, lw=1.3)
     for x, y in net.notches():
         c.saveState()
         c.setFillColor(hexc("#FFFFFF"))
@@ -462,6 +469,15 @@ def define_forms(c, nets, cfg, fonts):
         c.endForm()
 
 
+def frac(x):
+    """0.375 -> 3/8 (nearest 1/16), for instructions a person reads with a ruler."""
+    n = round(x * 16)
+    whole, rest = divmod(n, 16)
+    g = math.gcd(rest, 16)
+    part = f"{rest // g}/{16 // g}" if rest else ""
+    return f"{whole} {part}".strip() if whole else (part or "0")
+
+
 def instructions(c, cfg, fonts, d, pages):
     col = cfg["colors"]
     ink, soft = col["ink"], col["ink_soft"]
@@ -469,9 +485,13 @@ def instructions(c, cfg, fonts, d, pages):
     y = PAGE_H - 0.85
     text(c, 0.8, y, "Putting the box together", fonts["black"], 22, ink)
     y -= 0.33
-    text(c, 0.8, y, f"Holds the {d['n_cards']} cards (5.5 x 4.25 in, about {math.ceil(d['stack'] * 100) / 100:.2f}\" stacked) with "
-                    f"{cfg['box']['finger_room']:g}\" of room on every side for untrimmed cards.",
-         fonts["semibold"], 9.5, soft)
+    intro = (f"Holds the {d['n_cards']} cards (5.5 x 4.25 in, about {math.ceil(d['stack'] * 100) / 100:.2f}\" stacked) "
+             f"with {frac(cfg['box']['finger_room'])}\" of room on every side. "
+             "Made for building by hand: nothing needs to be exact.")
+    for k, ln in enumerate(simpleSplit(intro, fonts["semibold"], 9.5, 6.9 * INCH)):
+        if k:
+            y -= 0.16
+        text(c, 0.8, y, ln, fonts["semibold"], 9.5, soft)
     pb, pl = pages["base"], pages["lid"]
     split = pb + pl > 2
     if split:
@@ -489,16 +509,20 @@ def instructions(c, cfg, fonts, d, pages):
                            "cut off the white margin on that dotted line, lay it over its neighbour's OVERLAP strip so "
                            "the lines and + marks match, and glue-stick it down flat. Join the top pair and the bottom "
                            "pair first, then join the two halves."),
-        ("Cut", "Cut along every solid line, including the two circles on the base (they become finger notches)."),
+        ("Cut", "Cut along every solid line, including the two circles on the base (they become finger notches). "
+                "The colour runs past the lines, so a wobbly cut still looks fine."),
         ("Score", "Run an empty ballpoint pen along every dashed line against a ruler, so the folds come out crisp."),
         ("Fold the walls", "Fold the four walls up along the pink dashed lines, printed side out. "
                            "Fold the four GLUE tabs inward at the corners."),
         ("Glue the corners", "Glue each tab to the inside of the wall next to it and hold for 30 seconds "
                              "(binder clips help). Use a glue stick or double-sided tape; liquid glue wrinkles paper."),
         ("Fold the inner flaps", "Fold each inner flap down into the box along the green dash-dot line and glue it "
-                                 "flat against its wall. This doubles every wall, which makes a paper box much sturdier."),
-        ("Lid, then fill it", "Make the lid the same way; it slides down over the base. Slide the cards in, "
-                              "clue side up. Merry Christmas, Wendy!"),
+                                 "flat against its wall. The flaps stop short of the floor on purpose, so they never "
+                                 "need to fit exactly. Doubling the rim makes a paper box much sturdier."),
+        ("Lid, then fill it", "Make the lid the same way. It is cut "
+                              f"{frac(cfg['box']['lid_clearance'])}\" bigger than the base on every side, so it drops "
+                              "on loosely even if a fold is a little off. Slide the cards in, clue side up. "
+                              "Merry Christmas, Wendy!"),
     ]
     if not split:
         steps = [st for st in steps if st[0] != "Join the pages"]

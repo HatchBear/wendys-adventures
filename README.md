@@ -46,9 +46,12 @@ To try one card first: `python scripts/build_cards.py --proof 15` writes `output
 
 ## Building the box
 
-The box holds the **30 single cards** (5.5 × 4.25 in, about 0.35 in stacked). There's **¼ in of wiggle room on every side** (½ in
-total each way), so hand-cut cards with untrimmed edges slide in easily. Finger notches in the two long walls let you lift
-the cards out. Inside, the base is 6 × 4.75 × 0.75 in, and the lid slides over it. The box is designed for **regular printer paper**.
+The box holds the **30 single cards** (5.5 × 4.25 in, about 0.35 in stacked). It's made for **building by hand**, so
+nothing is snug. There's **⅜ in of room on every side** of the cards, and the lid is ¼ in bigger than the base on every side
+(measured at the corners, where the glue tabs make it thickest), so it drops on loosely. The inner flaps stop short of the floor so they never need an exact fit. Glue tabs stop well
+below the rim, and the color runs ⅛ in past the cut lines, so a wobbly cut still looks clean. Finger notches in the two
+long walls let you lift the cards out. Inside, the base is 6.25 × 5 × 0.78 in. The lid is about 6.8 × 5.5 × 0.6 in inside.
+The box is designed for **regular printer paper**. The wall height is limited by fitting each piece on one letter page.
 
 Print `output/box.pdf` (3 pages) at **Actual size** on regular letter paper. Page 1 is the base, page 2 the lid, and page 3
 has step-by-step instructions. Check the 1-inch bar at the top of each page. In short:
