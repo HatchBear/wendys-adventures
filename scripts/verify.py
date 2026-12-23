@@ -49,7 +49,7 @@ def address_scan():
 def pdf_checks():
     cfg = load_config()
     want = {"cards_front.pdf": (11, 8.5), "cards_back_short-edge.pdf": (11, 8.5), "cards_back_long-edge.pdf": (11, 8.5),
-            "alignment_test.pdf": (11, 8.5), "box.pdf": (8.5, 11)}
+            "alignment_test.pdf": (11, 8.5), "box.pdf": (8.5, 11), "box_large_format.pdf": (18, 24)}
     ok = True
     for name, (w, h) in want.items():
         doc = pymupdf.open(ROOT / "output" / name)

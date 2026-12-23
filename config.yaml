@@ -57,15 +57,17 @@ icons:
   stroke_width: 1.75         # in the 24-unit icon grid; every icon is drawn at this weight
 
 box:
-  # Two-piece box: a tray (base) and a telescoping lid, each on one letter sheet.
+  # Two-piece box (tray + telescoping lid) that holds the UNCUT Avery sheets (sheet size from `sheet:` above),
+  # printed on regular letter paper and joined from several pages (or one big print-shop sheet per piece).
   # Avery 8387 doesn't publish a caliper; 216 gsm matte is typically ~0.0105".
   card_thickness: 0.0105
-  scratch_layer: 0.001       # added by the scratch-off film on each card
-  card_count: 30
-  clearance: 0.075           # gap between the cards and each inside wall
-  base_depth: 0.75           # inside depth of the base (stack is ~0.35", leaves room for fingers)
-  lid_depth: 0.55
-  lid_clearance: 0.025       # gap between the base's outside and the lid's inside, each side
-  board_thickness: 0.012     # box cardstock (65-80 lb cover); used for fold allowances
-  thumb_notch_radius: 0.42   # finger notches on the long walls of the base
-  page_margin: 0.3           # keep the whole net at least this far from the sheet edge
+  scratch_layer: 0.001       # added by the scratch-off film
+  finger_room: 0.75          # gap between the sheets and EACH inside wall: room to slide a finger in
+  base_depth: 1.0            # inside depth of the base (8 sheets stack to ~0.1")
+  lid_depth: 0.75
+  lid_clearance: 0.04        # gap between the base's outside and the lid's inside, each side
+  paper_thickness: 0.004     # regular 20 lb copy paper; used for fold allowances
+  thumb_notch_radius: 0.6    # finger notches cut into the two long walls of the base
+  piece_pad: 0.5             # blank paper around each net (holds the page-joining marks)
+  tile_overlap: 0.5          # how much neighbouring letter pages overlap when joined
+  large_format: [18, 24]     # one-sheet-per-piece version for a print shop (inches)
