@@ -17,7 +17,7 @@ that opens that trip's page.
 | `data/CHANGES.md` | Every correction to the original spreadsheet (drive times, regions, locations) |
 | `config.yaml` | Card and scratch-zone size/position, QR size, colors, box dimensions |
 | `scripts/build_cards.py` | Card fronts, backs, alignment test and proof cards (`output/*.pdf`) |
-| `scripts/build_box.py` | Box dieline on letter pages plus instructions (`output/box.pdf`), and a one-sheet-per-piece print-shop version (`output/box_large_format.pdf`) |
+| `scripts/build_box.py` | Box dieline and instructions (`output/box.pdf`) |
 | `scripts/build_site.py` | Website, built into `docs/` (GitHub Pages serves this folder) |
 | `scripts/verify.py` | Runs every check: address scan, PDF sizes and fonts, QR decoding, links, live pages |
 | `templates/`, `assets/` | Web templates and CSS, line icons, the Nunito font (OFL) |
@@ -40,36 +40,30 @@ You need **Avery 8387** postcards (4¼ × 5½ in, 4 per sheet), an **inkjet** pr
    (or `cards_back_long-edge.pdf`). The last sheet has two blank slots; those two cards are spares.
 5. **Scan a few QR codes with a phone before scratch-coating.** Then put the 2 × 2 in scratch-off over the
    dashed square on each front. The dashed guide is 0.05 in outside the zone, so a sticker that lands inside it covers everything.
-6. Leave the sheets whole. The box is sized for the 8 uncut sheets, and a card can be snapped off along
-   the perforations whenever one is picked.
+6. Cut each sheet into its 4 cards. There's no need to trim the edges; the box has room for them.
 
 To try one card first: `python scripts/build_cards.py --proof 15` writes `output/proof_card_15.pdf`.
 
 ## Building the box
 
-The box holds the **8 uncut card sheets** (11 × 8.5 in, about 0.1 in stacked). There's **0.75 in of finger room**
-on every side, plus finger notches in the two long walls. Inside, the base is 12.5 × 10 × 1 in, and the lid slides over it.
-The box is designed for **regular printer paper** (no cardstock needed).
+The box holds the **30 single cards** (5.5 × 4.25 in, about 0.35 in stacked). There's **0.5 in of room on every side**, so
+hand-cut cards with untrimmed edges slide in easily and there's space for a finger. There are also finger notches in the two
+long walls. Inside, the base is 6.5 × 5.25 × 0.6 in, and the lid slides over it. The box is designed for **regular printer paper**.
 
-Each piece is bigger than a letter page, so you have two ways to print it:
-
-- **At home:** print `output/box.pdf` (9 pages) at **Actual size** on regular letter paper. Pages 1–4 are the base,
-  5–8 the lid, and page 9 has step-by-step instructions. Each page shows a small map of where it goes.
-  - Where a page says **TRIM**, cut off the white margin on that dotted line.
-  - Lay the trimmed edge over the neighbouring page's **OVERLAP** strip, line up the + marks and lines, and glue-stick it flat.
-- **No joining:** have a print shop print `output/box_large_format.pdf` on 18 × 24 in paper (one sheet per piece).
-
-Then, for each piece:
+Print `output/box.pdf` (3 pages) at **Actual size** on regular letter paper. Page 1 is the base, page 2 the lid, and page 3
+has step-by-step instructions. Check the 1-inch bar at the top of each page. In short:
 
 - **Cut** on the solid lines, including the two circles on the base (finger notches).
 - **Score** every dashed line with a ruler and a dry ballpoint pen.
   - Pink dashes fold **up** (printed side out).
   - Green dash-dot lines fold the inner flaps **down into the box**. That doubles every wall, which matters with paper.
 - **Glue** the hatched tabs inside the corners with a glue stick or double-sided tape (liquid glue wrinkles paper).
-- **Optional, for a firmer box:** glue a piece of cereal-box cardboard, 9.9 × 12.4 in, inside the base floor and
+- **Optional, for a firmer box:** glue a piece of cereal-box cardboard, 5.2 × 6.4 in, inside the base floor and
   another inside the lid top.
 
 All sizes come from the `box:` section of `config.yaml`. Change them there, then run `python scripts/build_box.py`.
+If a piece ever gets too big for one page, the script splits it across pages with joining marks and also makes
+`output/box_large_format.pdf` for a print shop.
 
 ## Updating the website
 

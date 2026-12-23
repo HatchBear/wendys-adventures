@@ -1,9 +1,10 @@
-"""Build the two-piece box that holds the UNCUT card sheets.
+"""Build the two-piece box that holds the 30 single cards: output/box.pdf
 
-  output/box.pdf               letter pages: base (4 pages), lid (4 pages), instructions.
-                               Each piece is too big for one sheet, so it is split into tiles that
-                               overlap and get glued together (alignment marks + a map on every page).
-  output/box_large_format.pdf  one piece per 18 x 24 in sheet, for a print shop (no joining).
+Page 1: base (tray with finger notches)   Page 2: lid   Last page: assembly instructions
+
+If the box settings ever make a piece too big for one letter page, that piece is split into
+overlapping pages with alignment marks and a map, and output/box_large_format.pdf is also made
+(one piece per 18 x 24 in sheet, for a print shop).
 
 Both pieces are double-walled trays: each outer wall has an inner flap that folds
 down inside it, covering the glue tabs and leaving a clean printed interior.
@@ -21,7 +22,8 @@ OUT = ROOT / "output" / "box.pdf"
 OUT_LARGE = ROOT / "output" / "box_large_format.pdf"
 PAGE_W, PAGE_H = 8.5, 11.0
 # printable window on each letter tile page (x0, y0, x1, y1): header above, legend below
-WIN = (0.35, 0.75, 8.15, 9.95)
+WIN = (0.3, 0.75, 8.2, 9.95)
+SINGLE_PAD = 0.05  # blank paper around a net that fits on one page
 
 CUT = "#3F3653"
 FOLD_UP = "#C2577A"      # dashed: fold walls/tabs up, printed side out
@@ -29,12 +31,12 @@ FOLD_IN = "#4F8A74"      # dash-dot: fold inner flaps back over the wall, into t
 
 
 def dims(cfg):
-    b, sheet = cfg["box"], cfg["sheet"]
+    b, card = cfg["box"], cfg["card"]
     t = b["paper_thickness"]
-    n_sheets = math.ceil(len(load_data()["trips"]) / (sheet["cols"] * sheet["rows"]))
-    stack = n_sheets * (b["card_thickness"] + b["scratch_layer"])
-    inner_w = sheet["height"] + 2 * b["finger_room"]   # 8.5 side
-    inner_l = sheet["width"] + 2 * b["finger_room"]    # 11 side
+    n_cards = len(load_data()["trips"])
+    stack = n_cards * (b["card_thickness"] + b["scratch_layer"])
+    inner_w = card["height"] + 2 * b["finger_room"]   # 4.25 side
+    inner_l = card["width"] + 2 * b["finger_room"]    # 5.5 side
     base = {
         "floor_w": inner_w + 2 * t, "floor_l": inner_l + 2 * t,  # inner flaps stand on the floor
         "h": b["base_depth"], "t": t, "notch": b["thumb_notch_radius"],
@@ -43,7 +45,7 @@ def dims(cfg):
     lid_in_w = base_out_w + 2 * b["lid_clearance"]
     lid_in_l = base_out_l + 2 * b["lid_clearance"]
     lid = {"floor_w": lid_in_w + 2 * t, "floor_l": lid_in_l + 2 * t, "h": b["lid_depth"], "t": t, "notch": 0}
-    return {"stack": stack, "n_sheets": n_sheets, "inner_w": inner_w, "inner_l": inner_l, "base": base, "lid": lid,
+    return {"stack": stack, "n_cards": n_cards, "inner_w": inner_w, "inner_l": inner_l, "base": base, "lid": lid,
             "base_out": (base_out_w, base_out_l), "lid_in": (lid_in_w, lid_in_l)}
 
 
@@ -437,14 +439,16 @@ def tile_pages(c, net, cfg, fonts, piece, d, first_no):
                 text(c, WIN[0], WIN[3] + 0.07, f"TRIM on this dotted line, then lay it over page {no - g['cols']}",
                      fonts["bold"], 7, ink, tracking=0.5)
             # header + footer
-            text(c, 0.55, PAGE_H - 0.55, f"Wendy's Adventures box  ·  {name}  ·  page {no - first_no + 1} of {n}",
-                 fonts["black"], 13, ink)
+            part = f"  ·  page {no - first_no + 1} of {n}" if n > 1 else ""
+            text(c, 0.55, PAGE_H - 0.55, f"Wendy's Adventures box  ·  {name}{part}", fonts["black"], 13, ink)
             text(c, 0.55, PAGE_H - 0.75, "Regular letter paper  ·  print at 100% / Actual size  ·  check:",
                  fonts["semibold"], 8, soft)
             one_inch_bar(c, fonts, cfg, 3.85, PAGE_H - 0.72)
-            text(c, 0.55, PAGE_H - 0.92, "Match the + marks and lines when you glue pages together. Instructions on the last page.",
-                 fonts["semibold"], 8, soft)
-            mini_map(c, fonts, cfg, g, (col, r), first_no)
+            hint = ("Match the + marks and lines when you glue pages together. Instructions on the last page."
+                    if n > 1 else "Instructions on the last page.")
+            text(c, 0.55, PAGE_H - 0.92, hint, fonts["semibold"], 8, soft)
+            if n > 1:
+                mini_map(c, fonts, cfg, g, (col, r), first_no)
             text(c, 8.15, 0.12, f"page {no}", fonts["semibold"], 7, soft, anchor="right")
             legend(c, fonts, cfg, x=0.55, y=0.3)
             c.showPage()
@@ -465,14 +469,22 @@ def instructions(c, cfg, fonts, d, pages):
     y = PAGE_H - 0.85
     text(c, 0.8, y, "Putting the box together", fonts["black"], 22, ink)
     y -= 0.33
-    text(c, 0.8, y, f"Holds the {d['n_sheets']} uncut card sheets (11 x 8.5 in, about {d['stack']:.2f}\" stacked) with "
-                    f"{cfg['box']['finger_room']}\" of finger room on every side.", fonts["semibold"], 9.5, soft)
+    text(c, 0.8, y, f"Holds the {d['n_cards']} cards (5.5 x 4.25 in, about {math.ceil(d['stack'] * 100) / 100:.2f}\" stacked) with "
+                    f"{cfg['box']['finger_room']}\" of room on every side, so untrimmed cards slide in easily.",
+         fonts["semibold"], 9.5, soft)
     pb, pl = pages["base"], pages["lid"]
+    split = pb + pl > 2
+    if split:
+        print_step = (f"Print pages 1-{pb + pl} on regular letter paper at 100% / Actual size (turn off \"Fit to page\"). "
+                      f"The 1-inch bar at the top of each page should measure exactly 1 inch. Pages 1-{pb} are the base, "
+                      f"{pb + 1}-{pb + pl} the lid. No-glue option: have a print shop print box_large_format.pdf "
+                      f"(18 x 24 in, one sheet per piece) and skip step 2.")
+    else:
+        print_step = ("Print pages 1 and 2 on regular letter paper at 100% / Actual size (turn off \"Fit to page\"). "
+                      "The 1-inch bar at the top of each page should measure exactly 1 inch. Page 1 is the base, "
+                      "page 2 the lid.")
     steps = [
-        ("Print", f"Print pages 1-{pb + pl} on regular letter paper at 100% / Actual size (turn off \"Fit to page\"). "
-                  f"The 1-inch bar at the top of each page should measure exactly 1 inch. Pages 1-{pb} are the base, "
-                  f"{pb + 1}-{pb + pl} the lid. No-glue option: have a print shop print box_large_format.pdf "
-                  f"(18 x 24 in, one sheet per piece) and skip step 2."),
+        ("Print", print_step),
         ("Join the pages", "Lay each piece's pages out like the little map in the top corner. Where a page says TRIM, "
                            "cut off the white margin on that dotted line, lay it over its neighbour's OVERLAP strip so "
                            "the lines and + marks match, and glue-stick it down flat. Join the top pair and the bottom "
@@ -485,9 +497,11 @@ def instructions(c, cfg, fonts, d, pages):
                              "(binder clips help). Use a glue stick or double-sided tape; liquid glue wrinkles paper."),
         ("Fold the inner flaps", "Fold each inner flap down into the box along the green dash-dot line and glue it "
                                  "flat against its wall. This doubles every wall, which makes a paper box much sturdier."),
-        ("Lid, then fill it", "Make the lid the same way; it slides down over the base. Lay the card sheets in, "
-                              "fronts up. Merry Christmas, Wendy!"),
+        ("Lid, then fill it", "Make the lid the same way; it slides down over the base. Slide the cards in, "
+                              "clue side up. Merry Christmas, Wendy!"),
     ]
+    if not split:
+        steps = [st for st in steps if st[0] != "Join the pages"]
     y -= 0.5
     for i, (head, body) in enumerate(steps, 1):
         c.saveState()
@@ -524,7 +538,7 @@ def instructions(c, cfg, fonts, d, pages):
     # dimensions summary
     b, l = d["base"], d["lid"]
     text(c, 0.8, 1.0, "Sizes used", fonts["black"], 11, ink)
-    text(c, 0.8, 0.8, f"Sheets 11 x 8.5 in  ·  base inside {d['inner_l']:.2f} x {d['inner_w']:.2f} x {b['h']:.2f} in  ·  "
+    text(c, 0.8, 0.8, f"Cards 5.5 x 4.25 in  ·  base inside {d['inner_l']:.2f} x {d['inner_w']:.2f} x {b['h']:.2f} in  ·  "
                       f"base outside {d['base_out'][1]:.2f} x {d['base_out'][0]:.2f} in", fonts["semibold"], 9, soft)
     text(c, 0.8, 0.62, f"Lid inside {d['lid_in'][1]:.2f} x {d['lid_in'][0]:.2f} x {l['h']:.2f} in  ·  "
                        f"all set in config.yaml (box section)", fonts["semibold"], 9, soft)
@@ -558,7 +572,12 @@ def large_format(cfg, fonts, nets, d):
 def main():
     cfg, fonts = load_config(), register_fonts()
     d = dims(cfg)
-    nets = {piece: Net(d[piece], cfg["box"]["piece_pad"]) for piece in ("base", "lid")}
+    nets = {}
+    for piece in ("base", "lid"):
+        net = Net(d[piece], SINGLE_PAD)
+        if net.sheet_w > WIN[2] - WIN[0] or net.sheet_h > WIN[3] - WIN[1]:
+            net = Net(d[piece], cfg["box"]["piece_pad"])   # needs splitting: room for joining marks
+        nets[piece] = net
     c = canvas.Canvas(str(OUT), pagesize=(PAGE_W * INCH, PAGE_H * INCH), initialFontName=fonts["regular"])
     c.setTitle("Wendy's Adventures - box dieline")
     define_forms(c, nets, cfg, fonts)
@@ -572,11 +591,15 @@ def main():
     instructions(c, cfg, fonts, d, pages)
     c.showPage()
     c.save()
-    print(f"stack estimate {d['stack']:.3f} in for {d['n_sheets']} sheets; base inside {d['inner_l']:.3f} x "
+    print(f"stack estimate {d['stack']:.3f} in for {d['n_cards']} cards; base inside {d['inner_l']:.3f} x "
           f"{d['inner_w']:.3f}; base outside {d['base_out'][1]:.3f} x {d['base_out'][0]:.3f}; "
           f"lid inside {d['lid_in'][1]:.3f} x {d['lid_in'][0]:.3f}")
     print("wrote", OUT)
-    large_format(cfg, fonts, nets, d)
+    if sum(pages.values()) > 2:
+        large_format(cfg, fonts, nets, d)
+    elif OUT_LARGE.exists():
+        OUT_LARGE.unlink()   # everything fits on letter pages; no print-shop version needed
+        print("removed", OUT_LARGE)
 
 
 if __name__ == "__main__":

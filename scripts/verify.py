@@ -52,6 +52,8 @@ def pdf_checks():
             "alignment_test.pdf": (11, 8.5), "box.pdf": (8.5, 11), "box_large_format.pdf": (18, 24)}
     ok = True
     for name, (w, h) in want.items():
+        if name == "box_large_format.pdf" and not (ROOT / "output" / name).exists():
+            continue  # only made when a box piece is too big for one letter page
         doc = pymupdf.open(ROOT / "output" / name)
         sizes = {(round(p.rect.width / 72, 3), round(p.rect.height / 72, 3)) for p in doc}
         fonts = {f[3]: f for p in doc for f in p.get_fonts()}
