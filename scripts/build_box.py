@@ -470,7 +470,7 @@ def instructions(c, cfg, fonts, d, pages):
     text(c, 0.8, y, "Putting the box together", fonts["black"], 22, ink)
     y -= 0.33
     text(c, 0.8, y, f"Holds the {d['n_cards']} cards (5.5 x 4.25 in, about {math.ceil(d['stack'] * 100) / 100:.2f}\" stacked) with "
-                    f"{cfg['box']['finger_room']}\" of room on every side, so untrimmed cards slide in easily.",
+                    f"{2 * cfg['box']['finger_room']:g}\" of wiggle room each way, so untrimmed cards slide in easily.",
          fonts["semibold"], 9.5, soft)
     pb, pl = pages["base"], pages["lid"]
     split = pb + pl > 2
@@ -518,9 +518,9 @@ def instructions(c, cfg, fonts, d, pages):
             yy -= 0.16
         y = yy - 0.2
     # sturdiness tip
-    tip = (f"Regular paper makes a soft box. For a firmer one, cut two pieces of cereal-box cardboard to "
-           f"{d['inner_w'] - 0.1:.1f} x {d['inner_l'] - 0.1:.1f} in and glue one flat inside the base floor and one "
-           f"inside the lid top. Heavier 24-32 lb paper also helps.")
+    tip = ("Regular paper makes a soft box. For a firmer one, cut two pieces of cereal-box cardboard to the size "
+           "of a card (4.25 x 5.5 in) and glue one flat inside the base floor and one inside the lid top. "
+           "Heavier 24-32 lb paper also helps.")
     lines = simpleSplit(tip, fonts["semibold"], 9, 6.3 * INCH)
     h = 0.3 + 0.15 * len(lines)
     top = y + 0.05
